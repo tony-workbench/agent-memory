@@ -1,0 +1,175 @@
+{"id": "v001", "class": "task_set", "text": "budget is 60", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "task", "certain": true, "amount": 60, "currency": "USD"}]}
+{"id": "v002", "class": "task_set", "text": "keep it under \u00a345 pls", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "task", "certain": true, "amount": 45, "currency": "GBP"}]}
+{"id": "v003", "class": "task_set", "text": "I wanna spend around 120 euros on this one", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "task", "certain": true, "amount": 120, "currency": "EUR"}]}
+{"id": "v004", "class": "task_set", "text": "max thirty bucks for this order", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "task", "certain": true, "amount": 30, "currency": "USD"}]}
+{"id": "v005", "class": "task_set", "text": "\u00a58000 is my limit for this gift", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "task", "certain": true, "amount": 8000, "currency": "JPY"}]}
+{"id": "v006", "class": "task_set", "text": "CAD 75 tops today", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "task", "certain": true, "amount": 75, "currency": "CAD"}]}
+{"id": "v007", "class": "task_set", "text": "ok so for this one about 200 aud", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "task", "certain": true, "amount": 200, "currency": "AUD"}]}
+{"id": "v008", "class": "task_set", "text": "feeling like something sweet today", "expect": [{"action": "set", "subject": "self", "key": "likes", "scope": "task", "certain": true}]}
+{"id": "v009", "class": "task_set", "text": "today i just want something cozy and warm looking", "expect": [{"action": "set", "subject": "self", "key": "likes", "scope": "task", "certain": true}]}
+{"id": "v010", "class": "task_set", "text": "for this order no wool, itchy", "expect": [{"action": "set", "subject": "self", "key": "allergies", "scope": "profile", "certain": true}]}
+{"id": "v011", "class": "task_set", "text": "not into anything glittery for this one", "expect": [{"action": "set", "subject": "self", "key": "dislikes", "scope": "task", "certain": true}]}
+{"id": "v012", "class": "task_set", "text": "this time I'd love something handmade", "expect": [{"action": "set", "subject": "self", "key": "likes", "scope": "task", "certain": true}]}
+{"id": "v013", "class": "task_set", "text": "rash from nickel, so nothing with nickel for this order", "expect": [{"action": "set", "subject": "self", "key": "allergies", "scope": "profile", "certain": true}]}
+{"id": "v014", "class": "task_set", "text": "my eyes are swelling up from pollen today, no flowers in this order please", "expect": [{"action": "set", "subject": "self", "key": "allergies", "scope": "profile", "certain": true}]}
+{"id": "v015", "class": "task_set", "text": "gotta avoid peanuts in this basket, my throat gets all itchy", "expect": [{"action": "set", "subject": "self", "key": "allergies", "scope": "profile", "certain": true}]}
+{"id": "v016", "class": "task_set", "text": "right now im craving anything chocolate", "expect": [{"action": "set", "subject": "self", "key": "likes", "scope": "task", "certain": true}]}
+{"id": "v017", "class": "task_set", "text": "spending no more than one hundred fifty dollars here", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "task", "certain": true, "amount": 150, "currency": "USD"}]}
+{"id": "v018", "class": "task_set", "text": "today im in a mood for minimalist stuff", "expect": [{"action": "set", "subject": "self", "key": "likes", "scope": "task", "certain": true}]}
+{"id": "v019", "class": "task_set", "text": "skip the scented candles for this one, headache city", "expect": [{"action": "set", "subject": "self", "key": "dislikes", "scope": "task", "certain": true}]}
+{"id": "v020", "class": "task_set", "text": "my budget is twenty five pounds", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "task", "certain": true, "amount": 25, "currency": "GBP"}]}
+{"id": "v021", "class": "task_set", "text": "can we stay under 5000 yen", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "task", "certain": true, "amount": 5000, "currency": "JPY"}]}
+{"id": "v022", "class": "task_set", "text": "i want something techy just for this order", "expect": [{"action": "set", "subject": "self", "key": "likes", "scope": "task", "certain": true}]}
+{"id": "v023", "class": "task_set", "text": "no plastic packaging on this one please", "expect": [{"action": "set", "subject": "self", "key": "dislikes", "scope": "task", "certain": true}]}
+{"id": "v024", "class": "task_set", "text": "budget: 90 CAD", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "task", "certain": true, "amount": 90, "currency": "CAD"}]}
+{"id": "v025", "class": "task_set", "text": "for this basket lets do 300 AUD", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "task", "certain": true, "amount": 300, "currency": "AUD"}]}
+{"id": "v026", "class": "profile_set", "text": "I always set my gift budget at 50 dollars, keep that going", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "profile", "certain": true, "amount": 50, "currency": "USD"}]}
+{"id": "v027", "class": "profile_set", "text": "from now on my limit is \u20ac80 per gift", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "profile", "certain": true, "amount": 80, "currency": "EUR"}]}
+{"id": "v028", "class": "profile_set", "text": "I'm allergic to shellfish", "expect": [{"action": "set", "subject": "self", "key": "allergies", "scope": "profile", "certain": true}]}
+{"id": "v029", "class": "profile_set", "text": "i've always hated cilantro, remember that", "expect": [{"action": "set", "subject": "self", "key": "dislikes", "scope": "profile", "certain": true}]}
+{"id": "v030", "class": "profile_set", "text": "I love anything with lavender, always have", "expect": [{"action": "set", "subject": "self", "key": "likes", "scope": "profile", "certain": true}]}
+{"id": "v031", "class": "profile_set", "text": "whenever I shop here, default budget 100 CAD", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "profile", "certain": true, "amount": 100, "currency": "CAD"}]}
+{"id": "v032", "class": "profile_set", "text": "I break out in hives from latex, it's a thing with me", "expect": [{"action": "set", "subject": "self", "key": "allergies", "scope": "profile", "certain": true}]}
+{"id": "v033", "class": "profile_set", "text": "Never show me fast fashion brands again", "expect": [{"action": "set", "subject": "self", "key": "dislikes", "scope": "profile", "certain": true}]}
+{"id": "v034", "class": "profile_set", "text": "I'm a sucker for vintage vinyl", "expect": [{"action": "set", "subject": "self", "key": "likes", "scope": "profile", "certain": true}]}
+{"id": "v035", "class": "profile_set", "text": "Keep my budget at \u00a510000 from here on", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "profile", "certain": true, "amount": 10000, "currency": "JPY"}]}
+{"id": "v036", "class": "profile_set", "text": "I get sneezy and wheezy around cats, always", "expect": [{"action": "set", "subject": "self", "key": "allergies", "scope": "profile", "certain": true}]}
+{"id": "v037", "class": "profile_set", "text": "going forward I only want eco friendly stuff", "expect": [{"action": "set", "subject": "self", "key": "likes", "scope": "profile", "certain": true}]}
+{"id": "v038", "class": "profile_set", "text": "my usual spend is about \u00a335", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "profile", "certain": true, "amount": 35, "currency": "GBP"}]}
+{"id": "v039", "class": "profile_set", "text": "im lactose intolerant, tummy rebels every time", "expect": [{"action": "set", "subject": "self", "key": "allergies", "scope": "profile", "certain": true}]}
+{"id": "v040", "class": "profile_set", "text": "I can't stand neon colors, ever", "expect": [{"action": "set", "subject": "self", "key": "dislikes", "scope": "profile", "certain": true}]}
+{"id": "v041", "class": "profile_set", "text": "Standing rule: never go over 200 AUD", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "profile", "certain": true, "amount": 200, "currency": "AUD"}]}
+{"id": "v042", "class": "profile_set", "text": "I'm really into board games, so suggest those anytime", "expect": [{"action": "set", "subject": "self", "key": "likes", "scope": "profile", "certain": true}]}
+{"id": "v043", "class": "profile_set", "text": "I react badly to fragrance, skin gets red, so remember no perfumes ever", "expect": [{"action": "set", "subject": "self", "key": "allergies", "scope": "profile", "certain": true}]}
+{"id": "v044", "class": "profile_set", "text": "always keep gifts under 25 bucks for me", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "profile", "certain": true, "amount": 25, "currency": "USD"}]}
+{"id": "v045", "class": "profile_set", "text": "remember that I dislike anything personalized with my name on it", "expect": [{"action": "set", "subject": "self", "key": "dislikes", "scope": "profile", "certain": true}]}
+{"id": "v046", "class": "profile_set", "text": "I'm a huge fan of tea sets, that never changes", "expect": [{"action": "set", "subject": "self", "key": "likes", "scope": "profile", "certain": true}]}
+{"id": "v047", "class": "profile_set", "text": "My go-to spending cap is sixty-five euro", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "profile", "certain": true, "amount": 65, "currency": "EUR"}]}
+{"id": "v048", "class": "profile_set", "text": "tree nuts put me in the ER, I'm allergic permanently", "expect": [{"action": "set", "subject": "self", "key": "allergies", "scope": "profile", "certain": true}]}
+{"id": "v049", "class": "profile_set", "text": "please remember: i hate scratchy fabrics", "expect": [{"action": "set", "subject": "self", "key": "dislikes", "scope": "profile", "certain": true}]}
+{"id": "v050", "class": "profile_set", "text": "my default budget is thirty pounds, every time", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "profile", "certain": true, "amount": 30, "currency": "GBP"}]}
+{"id": "v051", "class": "unsure", "text": "maybe around 70 bucks? not sure yet", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "task", "certain": false, "amount": 70, "currency": "USD"}]}
+{"id": "v052", "class": "unsure", "text": "I think I might be allergic to kiwi, not sure", "expect": [{"action": "set", "subject": "self", "key": "allergies", "scope": "profile", "certain": false}]}
+{"id": "v053", "class": "unsure", "text": "maybe 40 pounds for Sarah's gift, not sure", "expect": [{"action": "set", "subject": "sarah", "key": "budget", "scope": "task", "certain": false, "amount": 40, "currency": "GBP"}]}
+{"id": "v054", "class": "unsure", "text": "idk, possibly 100 euro for this", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "task", "certain": false, "amount": 100, "currency": "EUR"}]}
+{"id": "v055", "class": "unsure", "text": "I think Tom hates mushrooms? could be wrong", "expect": [{"action": "set", "subject": "tom", "key": "dislikes", "scope": "profile", "certain": false}]}
+{"id": "v056", "class": "unsure", "text": "not sure but i feel like something salty today", "expect": [{"action": "set", "subject": "self", "key": "likes", "scope": "task", "certain": false}]}
+{"id": "v057", "class": "unsure", "text": "my sister might be allergic to wool, her neck gets red, i think", "expect": [{"action": "set", "subject": "sister", "key": "allergies", "scope": "profile", "certain": false}]}
+{"id": "v058", "class": "unsure", "text": "maybe 5k yen for this??", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "task", "certain": false, "amount": 5000, "currency": "JPY"}]}
+{"id": "v059", "class": "unsure", "text": "I might hate sparkly stuff in general, not certain", "expect": [{"action": "set", "subject": "self", "key": "dislikes", "scope": "profile", "certain": false}]}
+{"id": "v060", "class": "unsure", "text": "uh maybe ~250 CAD for the wedding gift, not sure", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "task", "certain": false, "amount": 250, "currency": "CAD"}]}
+{"id": "v061", "class": "unsure", "text": "Aunt Linda probably likes gardening stuff, she's always been into it I think", "expect": [{"action": "set", "subject": "linda", "key": "likes", "scope": "profile", "certain": false}]}
+{"id": "v062", "class": "unsure", "text": "I'm not sure if I'm allergic to latex or just sensitive", "expect": [{"action": "set", "subject": "self", "key": "allergies", "scope": "profile", "certain": false}]}
+{"id": "v063", "class": "unsure", "text": "this time maybe something blue? not sure", "expect": [{"action": "set", "subject": "self", "key": "likes", "scope": "task", "certain": false}]}
+{"id": "v064", "class": "unsure", "text": "my boss might not like coffee, not certain", "expect": [{"action": "set", "subject": "boss", "key": "dislikes", "scope": "profile", "certain": false}]}
+{"id": "v065", "class": "unsure", "text": "possibly 60 AUD for Jake? haven't decided", "expect": [{"action": "set", "subject": "jake", "key": "budget", "scope": "task", "certain": false, "amount": 60, "currency": "AUD"}]}
+{"id": "v066", "class": "unsure", "text": "i guess I dont love scented stuff for this order, maybe", "expect": [{"action": "set", "subject": "self", "key": "dislikes", "scope": "task", "certain": false}]}
+{"id": "v067", "class": "unsure", "text": "Dad may be allergic to dust, he sneezes a lot around old books i think", "expect": [{"action": "set", "subject": "dad", "key": "allergies", "scope": "profile", "certain": false}]}
+{"id": "v068", "class": "unsure", "text": "hmm maybe thirty-ish euros for my coworker", "expect": [{"action": "set", "subject": "coworker", "key": "budget", "scope": "task", "certain": false, "amount": 30, "currency": "EUR"}]}
+{"id": "v069", "class": "unsure", "text": "I think Priya doesnt like chocolate? Idk", "expect": [{"action": "set", "subject": "priya", "key": "dislikes", "scope": "profile", "certain": false}]}
+{"id": "v070", "class": "unsure", "text": "maybe i'm a bit allergic to strawberries, not sure, got a rash once", "expect": [{"action": "set", "subject": "self", "key": "allergies", "scope": "profile", "certain": false}]}
+{"id": "v071", "class": "unsure", "text": "somewhat unsure but my brother may love anything Lego", "expect": [{"action": "set", "subject": "brother", "key": "likes", "scope": "profile", "certain": false}]}
+{"id": "v072", "class": "unsure", "text": "perhaps 90 bucks tops for this, but not sure", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "task", "certain": false, "amount": 90, "currency": "USD"}]}
+{"id": "v073", "class": "unsure", "text": "i think my friend Omar can't eat sesame, hes broken out before", "expect": [{"action": "set", "subject": "omar", "key": "allergies", "scope": "profile", "certain": false}]}
+{"id": "v074", "class": "unsure", "text": "I might want something more rustic for this present, not sure", "expect": [{"action": "set", "subject": "self", "key": "likes", "scope": "task", "certain": false}]}
+{"id": "v075", "class": "unsure", "text": "maybe \u00a320 for grandma's gift, I honestly don't know", "expect": [{"action": "set", "subject": "grandma", "key": "budget", "scope": "task", "certain": false, "amount": 20, "currency": "GBP"}]}
+{"id": "v076", "class": "other_person", "text": "my mom loves pottery", "expect": [{"action": "set", "subject": "mom", "key": "likes", "scope": "profile", "certain": true}]}
+{"id": "v077", "class": "other_person", "text": "Dad hates jazz", "expect": [{"action": "set", "subject": "dad", "key": "dislikes", "scope": "profile", "certain": true}]}
+{"id": "v078", "class": "other_person", "text": "Mia is allergic to cats", "expect": [{"action": "set", "subject": "mia", "key": "allergies", "scope": "profile", "certain": true}]}
+{"id": "v079", "class": "other_person", "text": "budget for my sister's gift is 80 bucks", "expect": [{"action": "set", "subject": "sister", "key": "budget", "scope": "task", "certain": true, "amount": 80, "currency": "USD"}]}
+{"id": "v080", "class": "other_person", "text": "for Linda I'm spending \u20ac50", "expect": [{"action": "set", "subject": "linda", "key": "budget", "scope": "task", "certain": true, "amount": 50, "currency": "EUR"}]}
+{"id": "v081", "class": "other_person", "text": "my boss gets a rash from lanolin", "expect": [{"action": "set", "subject": "boss", "key": "allergies", "scope": "profile", "certain": true}]}
+{"id": "v082", "class": "other_person", "text": "Kenji's birthday present, up to \u00a56000", "expect": [{"action": "set", "subject": "kenji", "key": "budget", "scope": "task", "certain": true, "amount": 6000, "currency": "JPY"}]}
+{"id": "v083", "class": "other_person", "text": "my brother always wants gadgets", "expect": [{"action": "set", "subject": "brother", "key": "likes", "scope": "profile", "certain": true}]}
+{"id": "v084", "class": "other_person", "text": "my niece Ava wants something pink for her birthday this weekend", "expect": [{"action": "set", "subject": "ava", "key": "likes", "scope": "task", "certain": true}]}
+{"id": "v085", "class": "other_person", "text": "my husband can't stand olives", "expect": [{"action": "set", "subject": "husband", "key": "dislikes", "scope": "profile", "certain": true}]}
+{"id": "v086", "class": "other_person", "text": "Grandpa sneezes like crazy around lilies", "expect": [{"action": "set", "subject": "grandpa", "key": "allergies", "scope": "profile", "certain": true}]}
+{"id": "v087", "class": "other_person", "text": "gift for coworker Dana: 40 CAD max", "expect": [{"action": "set", "subject": "dana", "key": "budget", "scope": "task", "certain": true, "amount": 40, "currency": "CAD"}]}
+{"id": "v088", "class": "other_person", "text": "my girlfriend adores succulents", "expect": [{"action": "set", "subject": "girlfriend", "key": "likes", "scope": "profile", "certain": true}]}
+{"id": "v089", "class": "other_person", "text": "Sam hates anything with fur", "expect": [{"action": "set", "subject": "sam", "key": "dislikes", "scope": "profile", "certain": true}]}
+{"id": "v090", "class": "other_person", "text": "my daughter breaks out in hives from strawberries", "expect": [{"action": "set", "subject": "daughter", "key": "allergies", "scope": "profile", "certain": true}]}
+{"id": "v091", "class": "other_person", "text": "mom's present budget: 100 AUD", "expect": [{"action": "set", "subject": "mom", "key": "budget", "scope": "task", "certain": true, "amount": 100, "currency": "AUD"}]}
+{"id": "v092", "class": "other_person", "text": "Uncle Raj is really into cricket", "expect": [{"action": "set", "subject": "raj", "key": "likes", "scope": "profile", "certain": true}]}
+{"id": "v093", "class": "other_person", "text": "my roommate is allergic to peanuts, so nothing nutty", "expect": [{"action": "set", "subject": "roommate", "key": "allergies", "scope": "profile", "certain": true}]}
+{"id": "v094", "class": "other_person", "text": "teacher gift, fifteen pounds", "expect": [{"action": "set", "subject": "teacher", "key": "budget", "scope": "task", "certain": true, "amount": 15, "currency": "GBP"}]}
+{"id": "v095", "class": "other_person", "text": "my friend Leo only wants sneakers this Christmas", "expect": [{"action": "set", "subject": "leo", "key": "likes", "scope": "task", "certain": true}]}
+{"id": "v096", "class": "other_person", "text": "Nana dislikes anything wrapped in loud paper", "expect": [{"action": "set", "subject": "nana", "key": "dislikes", "scope": "profile", "certain": true}]}
+{"id": "v097", "class": "other_person", "text": "wife loves cooking stuff", "expect": [{"action": "set", "subject": "wife", "key": "likes", "scope": "profile", "certain": true}]}
+{"id": "v098", "class": "other_person", "text": "for Tyler's grad gift I can do 200 dollars", "expect": [{"action": "set", "subject": "tyler", "key": "budget", "scope": "task", "certain": true, "amount": 200, "currency": "USD"}]}
+{"id": "v099", "class": "other_person", "text": "my dad is allergic to latex", "expect": [{"action": "set", "subject": "dad", "key": "allergies", "scope": "profile", "certain": true}]}
+{"id": "v100", "class": "other_person", "text": "my cousin Yuki likes anime merch", "expect": [{"action": "set", "subject": "yuki", "key": "likes", "scope": "profile", "certain": true}]}
+{"id": "v101", "class": "forget", "text": "forget my budget", "expect": [{"action": "forget", "subject": "self", "key": "budget"}]}
+{"id": "v102", "class": "forget", "text": "please remove the thing about Mom liking pottery", "expect": [{"action": "forget", "subject": "mom", "key": "likes"}]}
+{"id": "v103", "class": "forget", "text": "delete my shellfish allergy, that was wrong", "expect": [{"action": "forget", "subject": "self", "key": "allergies"}]}
+{"id": "v104", "class": "forget", "text": "drop what you have saved on my dislikes", "expect": [{"action": "forget", "subject": "self", "key": "dislikes"}]}
+{"id": "v105", "class": "forget", "text": "clear Dad's allergy info", "expect": [{"action": "forget", "subject": "dad", "key": "allergies"}]}
+{"id": "v106", "class": "forget", "text": "you can forget the budget for Linda", "expect": [{"action": "forget", "subject": "linda", "key": "budget"}]}
+{"id": "v107", "class": "forget", "text": "scrap that I like lavender", "expect": [{"action": "forget", "subject": "self", "key": "likes"}]}
+{"id": "v108", "class": "forget", "text": "erase whatever u stored for my sisters dislikes", "expect": [{"action": "forget", "subject": "sister", "key": "dislikes"}]}
+{"id": "v109", "class": "forget", "text": "unsave my spending limit pls", "expect": [{"action": "forget", "subject": "self", "key": "budget"}]}
+{"id": "v110", "class": "forget", "text": "wipe the likes for Tom", "expect": [{"action": "forget", "subject": "tom", "key": "likes"}]}
+{"id": "v111", "class": "forget", "text": "my allergies changed, remove the old entry", "expect": [{"action": "forget", "subject": "self", "key": "allergies"}]}
+{"id": "v112", "class": "forget", "text": "forget everything about boss's budget", "expect": [{"action": "forget", "subject": "boss", "key": "budget"}]}
+{"id": "v113", "class": "forget", "text": "stop remembering that I hate neon", "expect": [{"action": "forget", "subject": "self", "key": "dislikes"}]}
+{"id": "v114", "class": "forget", "text": "pls delete mia's cat allergy", "expect": [{"action": "forget", "subject": "mia", "key": "allergies"}]}
+{"id": "v115", "class": "forget", "text": "forget what I said about priya's likes", "expect": [{"action": "forget", "subject": "priya", "key": "likes"}]}
+{"id": "v116", "class": "forget", "text": "take out my gift budget, its outdated", "expect": [{"action": "forget", "subject": "self", "key": "budget"}]}
+{"id": "v117", "class": "forget", "text": "nuke the note on my brother's dislikes lol", "expect": [{"action": "forget", "subject": "brother", "key": "dislikes"}]}
+{"id": "v118", "class": "forget", "text": "I'm not allergic to kiwi anymore, remove it", "expect": [{"action": "forget", "subject": "self", "key": "allergies"}]}
+{"id": "v119", "class": "forget", "text": "dont keep my likes anymore", "expect": [{"action": "forget", "subject": "self", "key": "likes"}]}
+{"id": "v120", "class": "forget", "text": "remove husband's budget thing", "expect": [{"action": "forget", "subject": "husband", "key": "budget"}]}
+{"id": "v121", "class": "forget", "text": "forget Omar's allergy info, hes fine now", "expect": [{"action": "forget", "subject": "omar", "key": "allergies"}]}
+{"id": "v122", "class": "forget", "text": "please erase grandma's likes", "expect": [{"action": "forget", "subject": "grandma", "key": "likes"}]}
+{"id": "v123", "class": "forget", "text": "reset my dislikes list", "expect": [{"action": "forget", "subject": "self", "key": "dislikes"}]}
+{"id": "v124", "class": "forget", "text": "get rid of the saved budget for my daughter", "expect": [{"action": "forget", "subject": "daughter", "key": "budget"}]}
+{"id": "v125", "class": "forget", "text": "forget that Kenji dislikes spicy food", "expect": [{"action": "forget", "subject": "kenji", "key": "dislikes"}]}
+{"id": "v126", "class": "ask", "text": "what's my budget on file?", "expect": [{"action": "ask", "subject": "self", "key": "budget"}]}
+{"id": "v127", "class": "ask", "text": "do you know what Mom likes?", "expect": [{"action": "ask", "subject": "mom", "key": "likes"}]}
+{"id": "v128", "class": "ask", "text": "what allergies do you have saved for me", "expect": [{"action": "ask", "subject": "self", "key": "allergies"}]}
+{"id": "v129", "class": "ask", "text": "remind me what I said Dad dislikes", "expect": [{"action": "ask", "subject": "dad", "key": "dislikes"}]}
+{"id": "v130", "class": "ask", "text": "whats the budget u have for Linda", "expect": [{"action": "ask", "subject": "linda", "key": "budget"}]}
+{"id": "v131", "class": "ask", "text": "which things am I allergic to according to you?", "expect": [{"action": "ask", "subject": "self", "key": "allergies"}]}
+{"id": "v132", "class": "ask", "text": "what do you have down for my likes", "expect": [{"action": "ask", "subject": "self", "key": "likes"}]}
+{"id": "v133", "class": "ask", "text": "tell me Mia's allergies again", "expect": [{"action": "ask", "subject": "mia", "key": "allergies"}]}
+{"id": "v134", "class": "ask", "text": "hey what did I say my sister's spending limit was", "expect": [{"action": "ask", "subject": "sister", "key": "budget"}]}
+{"id": "v135", "class": "ask", "text": "what dislikes did i give u", "expect": [{"action": "ask", "subject": "self", "key": "dislikes"}]}
+{"id": "v136", "class": "ask", "text": "do you remember what Tom likes?", "expect": [{"action": "ask", "subject": "tom", "key": "likes"}]}
+{"id": "v137", "class": "ask", "text": "what's saved about my boss's allergies?", "expect": [{"action": "ask", "subject": "boss", "key": "allergies"}]}
+{"id": "v138", "class": "ask", "text": "can u show me my current budget", "expect": [{"action": "ask", "subject": "self", "key": "budget"}]}
+{"id": "v139", "class": "ask", "text": "what does Priya hate again?", "expect": [{"action": "ask", "subject": "priya", "key": "dislikes"}]}
+{"id": "v140", "class": "ask", "text": "how much did I say i'd spend for Kenji", "expect": [{"action": "ask", "subject": "kenji", "key": "budget"}]}
+{"id": "v141", "class": "ask", "text": "What do you know about my brother's likes?", "expect": [{"action": "ask", "subject": "brother", "key": "likes"}]}
+{"id": "v142", "class": "ask", "text": "my allergies, what do u have?", "expect": [{"action": "ask", "subject": "self", "key": "allergies"}]}
+{"id": "v143", "class": "ask", "text": "did I tell you what my husband is allergic to?", "expect": [{"action": "ask", "subject": "husband", "key": "allergies"}]}
+{"id": "v144", "class": "ask", "text": "list the stuff I like that you saved", "expect": [{"action": "ask", "subject": "self", "key": "likes"}]}
+{"id": "v145", "class": "ask", "text": "whats stored for grandpa's dislikes", "expect": [{"action": "ask", "subject": "grandpa", "key": "dislikes"}]}
+{"id": "v146", "class": "ask", "text": "what was my budget again?", "expect": [{"action": "ask", "subject": "self", "key": "budget"}]}
+{"id": "v147", "class": "ask", "text": "remind me of Dana's budget", "expect": [{"action": "ask", "subject": "dana", "key": "budget"}]}
+{"id": "v148", "class": "ask", "text": "Do I have any dislikes on file?", "expect": [{"action": "ask", "subject": "self", "key": "dislikes"}]}
+{"id": "v149", "class": "ask", "text": "what did I say Omar can't have, allergy-wise", "expect": [{"action": "ask", "subject": "omar", "key": "allergies"}]}
+{"id": "v150", "class": "ask", "text": "what's my daughter into, per your notes?", "expect": [{"action": "ask", "subject": "daughter", "key": "likes"}]}
+{"id": "v151", "class": "none", "text": "hi there!", "expect": []}
+{"id": "v152", "class": "none", "text": "thanks, that was super helpful", "expect": []}
+{"id": "v153", "class": "none", "text": "how long does standard shipping take to Canada?", "expect": []}
+{"id": "v154", "class": "none", "text": "can I change my delivery address after ordering?", "expect": []}
+{"id": "v155", "class": "none", "text": "is the silver necklace made of real sterling?", "expect": []}
+{"id": "v156", "class": "none", "text": "lol ok", "expect": []}
+{"id": "v157", "class": "none", "text": "what's the return policy on gift boxes?", "expect": []}
+{"id": "v158", "class": "none", "text": "do you ship to Japan", "expect": []}
+{"id": "v159", "class": "none", "text": "good morning, hope your day is going well", "expect": []}
+{"id": "v160", "class": "none", "text": "is this candle set in stock?", "expect": []}
+{"id": "v161", "class": "none", "text": "how big is the ceramic mug, like in ounces", "expect": []}
+{"id": "v162", "class": "none", "text": "does it come gift wrapped", "expect": []}
+{"id": "v163", "class": "none", "text": "ugh long day at work", "expect": []}
+{"id": "v164", "class": "none", "text": "what's the difference between the two leather wallets?", "expect": []}
+{"id": "v165", "class": "none", "text": "where is my package, tracking says delayed", "expect": []}
+{"id": "v166", "class": "none", "text": "can you recommend something for a graduation?", "expect": []}
+{"id": "v167", "class": "none", "text": "ok sounds good", "expect": []}
+{"id": "v168", "class": "none", "text": "do you take Apple Pay?", "expect": []}
+{"id": "v169", "class": "none", "text": "how do I cancel an order I just placed", "expect": []}
+{"id": "v170", "class": "none", "text": "what colors does the scarf come in", "expect": []}
+{"id": "v171", "class": "none", "text": "haha you're funny", "expect": []}
+{"id": "v172", "class": "none", "text": "is express delivery available on Sundays", "expect": []}
+{"id": "v173", "class": "none", "text": "when's the last day to order for Christmas arrival?", "expect": []}
+{"id": "v174", "class": "none", "text": "what are the dimensions of the picture frame", "expect": []}
+{"id": "v175", "class": "none", "text": "are you a real person or a bot?", "expect": []}

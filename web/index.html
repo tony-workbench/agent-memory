@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Memory</title>
+<meta name="description" content="Tell one agent. Every agent you chose already knows.">
+<link rel="canonical" href="https://tony-workbench.github.io/agent-memory/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Agent Memory">
+<meta property="og:description" content="Tell one agent. Every agent you chose already knows.">
+<meta property="og:url" content="https://tony-workbench.github.io/agent-memory/">
+<meta property="og:image" content="https://tony-workbench.github.io/agent-memory/img/share.jpg">
+<meta property="og:image:alt" content="Recipe Agent hears about the peanut allergy once; Order Agent skips the peanut dishes">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0d10">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" type="image/jpeg" href="img/memory.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><img class="logo" src="img/memory.jpg" alt="" width="256" height="256">Agent Memory</div>
+  <a class="top-link" id="chat-link" href="https://asi1.ai/">Chat in ASI:One</a>
+</header>
+
+<main>
+  <h1 class="headline">Tell one agent.<br><em>Every agent you chose already knows.</em></h1>
+
+  <section class="stage" id="stage" data-step="0">
+    <article class="win" id="recipe">
+      <div class="win-bar"><img class="av" src="img/chef.jpg" alt="" width="256" height="256">Recipe Agent</div>
+      <div class="win-body">
+        <div class="msg user" id="r-said"></div>
+        <figure class="dish" id="r-result">
+          <div class="photo"><img id="r-img" alt="" width="480" height="480"><span class="flag" id="r-flag"><img src="img/peanut.jpg" alt="contains peanuts" width="256" height="256"></span></div>
+          <figcaption id="r-dish"></figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <div class="wire left" id="wire-l"><span class="pulse"></span><span class="sw on" id="sw-l" aria-hidden="true"></span></div>
+
+    <div class="mem" id="mem">
+      <img class="mem-icon" src="img/memory.jpg" alt="" width="256" height="256">
+      <div class="mem-title">Your memory</div>
+      <div class="card" id="card-allergy"><span class="ic no"><img src="img/peanut.jpg" alt="" width="256" height="256"></span><span class="cv">No peanuts</span><span class="yes" title="saved after you said yes">✓ yes</span></div>
+      <div class="card" id="card-diet"><span class="ic"><img src="img/leaf.jpg" alt="" width="256" height="256"></span><span class="cv">Vegetarian</span></div>
+      <div class="card ghost" id="card-ghost"><span class="ic"><img src="img/peanut.jpg" alt="" width="256" height="256"></span><span class="cv">Forgotten</span></div>
+    </div>
+
+    <div class="wire right" id="wire-r"><span class="pulse"></span><button class="sw on" id="sw-r" aria-label="Share with Order Agent" aria-pressed="true"></button></div>
+
+    <article class="win" id="order">
+      <div class="win-bar"><img class="av" src="img/scooter.jpg" alt="" width="256" height="256">Order Agent <span class="other">a different agent</span></div>
+      <div class="win-body">
+        <div class="msg user" id="o-said"></div>
+        <ul class="menu" id="menu"></ul>
+        <div class="chip" id="o-chip"><img class="mini" src="img/chef.jpg" alt="" width="256" height="256"><span id="o-chip-text"></span></div>
+      </div>
+    </article>
+  </section>
+
+  <div class="receipt" id="receipt" aria-live="polite"></div>
+
+  <nav class="rail" id="rail" aria-label="Steps">
+    <button data-step="1">Tell once</button>
+    <button data-step="2">Another agent knows</button>
+    <button data-step="3">Just this time</button>
+    <button data-step="4">Stop sharing</button>
+    <button data-step="5">Forget</button>
+  </nav>
+
+  <section class="below">
+    <div class="use">
+      <h2>Add it to your agent</h2>
+      <pre tabindex="0" role="region" aria-label="Code to copy into your agent"><code>await client.learn(ctx, user, text, {"diet": "text", "allergies": "sensitive"})
+items = (await client.recall(ctx, user, ["diet", "allergies"])).data["items"]</code></pre>
+      <p>Agent Memory on Fetch.ai: <code id="addr"></code></p>
+    </div>
+    <details class="run">
+      <summary>Every message of the recorded real run</summary>
+      <ol id="run-steps"></ol>
+    </details>
+  </section>
+</main>
+<noscript><p class="receipt">This page replays a recorded run and needs JavaScript.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>

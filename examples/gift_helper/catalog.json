@@ -1,0 +1,10 @@
+[
+  {"id": "g1", "name": "Japanese garden tool set", "price": 42, "tags": ["gardening", "tools"]},
+  {"id": "g2", "name": "Herb seed kit with trowel", "price": 24, "tags": ["gardening", "plants"]},
+  {"id": "g3", "name": "Gardening gloves", "price": 16, "tags": ["gardening"]},
+  {"id": "g4", "name": "Cedar raised planter", "price": 58, "tags": ["gardening", "plants"]},
+  {"id": "g5", "name": "Lavender perfume", "price": 29, "tags": ["perfume", "scent"]},
+  {"id": "g6", "name": "Soy candle trio", "price": 27, "tags": ["candles", "scent"]},
+  {"id": "g7", "name": "Ceramic teapot", "price": 38, "tags": ["tea", "kitchen"]},
+  {"id": "g8", "name": "Puzzle, 1000 pieces", "price": 21, "tags": ["puzzles", "games"]}
+]

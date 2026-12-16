@@ -1,0 +1,8 @@
+[
+ {"id": "m1", "name": "Pad Thai with chicken and peanuts", "price": 14, "diets": ["any"], "contains": ["peanuts", "shellfish"]},
+ {"id": "m2", "name": "Satay tofu wrap", "price": 11, "diets": ["vegetarian", "vegan", "pescatarian", "any"], "contains": ["peanuts", "gluten"]},
+ {"id": "m3", "name": "Green curry with tofu", "price": 12, "diets": ["vegetarian", "vegan", "pescatarian", "any"], "contains": []},
+ {"id": "m4", "name": "Grilled salmon bowl", "price": 16, "diets": ["pescatarian", "any"], "contains": ["fish"]},
+ {"id": "m5", "name": "Margherita pizza", "price": 13, "diets": ["vegetarian", "pescatarian", "any"], "contains": ["dairy", "gluten"]},
+ {"id": "m6", "name": "Cheeseburger", "price": 12, "diets": ["any"], "contains": ["dairy", "gluten"]}
+]

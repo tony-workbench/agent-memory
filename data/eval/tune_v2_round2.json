@@ -1,0 +1,2453 @@
+{
+ "model": "asi1",
+ "results": {
+  "v001": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 60,
+      "currency": "USD"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "budget is 60"
+    }
+   ]
+  },
+  "v002": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 45,
+      "currency": "GBP"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "keep it under \u00a345"
+    }
+   ]
+  },
+  "v003": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 120,
+      "currency": "EUR"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "spend around 120 euros on this one"
+    }
+   ]
+  },
+  "v004": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 30,
+      "currency": "USD"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "max thirty bucks for this order"
+    }
+   ]
+  },
+  "v005": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 8000,
+      "currency": "JPY"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "\u00a58000 is my limit for this gift"
+    }
+   ]
+  },
+  "v006": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 75,
+      "currency": "CAD"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "CAD 75 tops today"
+    }
+   ]
+  },
+  "v007": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 200,
+      "currency": "AUD"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "for this one about 200 aud"
+    }
+   ]
+  },
+  "v008": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "something sweet"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "feeling like something sweet today"
+    }
+   ]
+  },
+  "v009": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "cozy and warm looking"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "today i just want something cozy and warm looking"
+    }
+   ]
+  },
+  "v010": {
+   "ok": false,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "allergies",
+     "value": {
+      "text": "wool (causes itchiness)"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "for this order no wool, itchy"
+    }
+   ]
+  },
+  "v011": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "dislikes",
+     "value": {
+      "text": "glittery things"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "not into anything glittery for this one"
+    }
+   ]
+  },
+  "v012": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "something handmade"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "this time I'd love something handmade"
+    }
+   ]
+  },
+  "v013": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "allergies",
+     "value": {
+      "text": "nickel"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "rash from nickel, so nothing with nickel for this order"
+    }
+   ]
+  },
+  "v014": {
+   "ok": false,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "allergies",
+     "value": {
+      "text": "pollen"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "my eyes are swelling up from pollen today"
+    },
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "dislikes",
+     "value": {
+      "text": "flowers"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "no flowers in this order please"
+    }
+   ]
+  },
+  "v015": {
+   "ok": false,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "allergies",
+     "value": {
+      "text": "peanuts"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "gotta avoid peanuts in this basket, my throat gets all itchy"
+    }
+   ]
+  },
+  "v016": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "chocolate"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "right now im craving anything chocolate"
+    }
+   ]
+  },
+  "v017": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 150,
+      "currency": "USD"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "spending no more than one hundred fifty dollars here"
+    }
+   ]
+  },
+  "v018": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "minimalist stuff"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "today im in a mood for minimalist stuff"
+    }
+   ]
+  },
+  "v019": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "dislikes",
+     "value": {
+      "text": "scented candles"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "skip the scented candles for this one, headache city"
+    }
+   ]
+  },
+  "v020": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 25,
+      "currency": "GBP"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "my budget is twenty five pounds"
+    }
+   ]
+  },
+  "v021": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 5000,
+      "currency": "JPY"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "stay under 5000 yen"
+    }
+   ]
+  },
+  "v022": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "techy"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "i want something techy just for this order"
+    }
+   ]
+  },
+  "v023": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "dislikes",
+     "value": {
+      "text": "plastic packaging"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "no plastic packaging on this one please"
+    }
+   ]
+  },
+  "v024": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 90,
+      "currency": "CAD"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "budget: 90 CAD"
+    }
+   ]
+  },
+  "v025": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 300,
+      "currency": "AUD"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "for this basket lets do 300 AUD"
+    }
+   ]
+  },
+  "v026": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 50,
+      "currency": "USD"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "I always set my gift budget at 50 dollars, keep that going"
+    }
+   ]
+  },
+  "v027": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 80,
+      "currency": "EUR"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "from now on my limit is \u20ac80 per gift"
+    }
+   ]
+  },
+  "v028": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "allergies",
+     "value": {
+      "text": "shellfish"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "I'm allergic to shellfish"
+    }
+   ]
+  },
+  "v029": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "dislikes",
+     "value": {
+      "text": "cilantro"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "i've always hated cilantro"
+    }
+   ]
+  },
+  "v030": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "lavender"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "I love anything with lavender, always have"
+    }
+   ]
+  },
+  "v031": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 100,
+      "currency": "CAD"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "whenever I shop here, default budget 100 CAD"
+    }
+   ]
+  },
+  "v032": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "allergies",
+     "value": {
+      "text": "latex (causes hives)"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "I break out in hives from latex, it's a thing with me"
+    }
+   ]
+  },
+  "v033": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "dislikes",
+     "value": {
+      "text": "fast fashion brands"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "Never show me fast fashion brands again"
+    }
+   ]
+  },
+  "v034": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "vintage vinyl"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "I'm a sucker for vintage vinyl"
+    }
+   ]
+  },
+  "v035": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 10000,
+      "currency": "JPY"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "Keep my budget at \u00a510000 from here on"
+    }
+   ]
+  },
+  "v036": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "allergies",
+     "value": {
+      "text": "cats"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "I get sneezy and wheezy around cats, always"
+    }
+   ]
+  },
+  "v037": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "eco friendly stuff"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "going forward I only want eco friendly stuff"
+    }
+   ]
+  },
+  "v038": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 35,
+      "currency": "GBP"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "my usual spend is about \u00a335"
+    }
+   ]
+  },
+  "v039": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "allergies",
+     "value": {
+      "text": "lactose intolerant"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "im lactose intolerant, tummy rebels every time"
+    }
+   ]
+  },
+  "v040": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "dislikes",
+     "value": {
+      "text": "neon colors"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "I can't stand neon colors, ever"
+    }
+   ]
+  },
+  "v041": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 200,
+      "currency": "AUD"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "Standing rule: never go over 200 AUD"
+    }
+   ]
+  },
+  "v042": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "board games"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "I'm really into board games, so suggest those anytime"
+    }
+   ]
+  },
+  "v043": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "allergies",
+     "value": {
+      "text": "fragrance/perfume \u2013 skin gets red"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "react badly to fragrance, skin gets red"
+    }
+   ]
+  },
+  "v044": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 25,
+      "currency": "USD"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "always keep gifts under 25 bucks for me"
+    }
+   ]
+  },
+  "v045": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "dislikes",
+     "value": {
+      "text": "anything personalized with my name on it"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "remember that I dislike anything personalized with my name on it"
+    }
+   ]
+  },
+  "v046": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "tea sets"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "huge fan of tea sets, that never changes"
+    }
+   ]
+  },
+  "v047": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 65,
+      "currency": "EUR"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "My go-to spending cap is sixty-five euro"
+    }
+   ]
+  },
+  "v048": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "allergies",
+     "value": {
+      "text": "tree nuts"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "tree nuts put me in the ER, I'm allergic permanently"
+    }
+   ]
+  },
+  "v049": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "dislikes",
+     "value": {
+      "text": "scratchy fabrics"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "i hate scratchy fabrics"
+    }
+   ]
+  },
+  "v050": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 30,
+      "currency": "GBP"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "my default budget is thirty pounds, every time"
+    }
+   ]
+  },
+  "v051": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 70,
+      "currency": "USD"
+     },
+     "scope": "task",
+     "certain": false,
+     "evidence": "maybe around 70 bucks? not sure yet"
+    }
+   ]
+  },
+  "v052": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "allergies",
+     "value": {
+      "text": "kiwi"
+     },
+     "scope": "profile",
+     "certain": false,
+     "evidence": "I think I might be allergic to kiwi, not sure"
+    }
+   ]
+  },
+  "v053": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "sarah",
+     "key": "budget",
+     "value": {
+      "amount": 40,
+      "currency": "GBP"
+     },
+     "scope": "task",
+     "certain": false,
+     "evidence": "maybe 40 pounds for Sarah's gift, not sure"
+    }
+   ]
+  },
+  "v054": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 100,
+      "currency": "EUR"
+     },
+     "scope": "task",
+     "certain": false,
+     "evidence": "possibly 100 euro for this"
+    }
+   ]
+  },
+  "v055": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "tom",
+     "key": "dislikes",
+     "value": {
+      "text": "mushrooms"
+     },
+     "scope": "profile",
+     "certain": false,
+     "evidence": "Tom hates mushrooms? could be wrong"
+    }
+   ]
+  },
+  "v056": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "salty"
+     },
+     "scope": "task",
+     "certain": false,
+     "evidence": "i feel like something salty today"
+    }
+   ]
+  },
+  "v057": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "sister",
+     "key": "allergies",
+     "value": {
+      "text": "wool"
+     },
+     "scope": "profile",
+     "certain": false,
+     "evidence": "might be allergic to wool, her neck gets red, i think"
+    }
+   ]
+  },
+  "v058": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 5000,
+      "currency": "JPY"
+     },
+     "scope": "task",
+     "certain": false,
+     "evidence": "maybe 5k yen for this??"
+    }
+   ]
+  },
+  "v059": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "dislikes",
+     "value": {
+      "text": "sparkly stuff"
+     },
+     "scope": "profile",
+     "certain": false,
+     "evidence": "might hate sparkly stuff in general, not certain"
+    }
+   ]
+  },
+  "v060": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 250,
+      "currency": "CAD"
+     },
+     "scope": "task",
+     "certain": false,
+     "evidence": "~250 CAD for the wedding gift, not sure"
+    }
+   ]
+  },
+  "v061": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "linda",
+     "key": "likes",
+     "value": {
+      "text": "gardening stuff"
+     },
+     "scope": "profile",
+     "certain": false,
+     "evidence": "Aunt Linda probably likes gardening stuff, she's always been into it I think"
+    }
+   ]
+  },
+  "v062": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "allergies",
+     "value": {
+      "text": "possibly latex (unsure if allergy or just sensitivity)"
+     },
+     "scope": "profile",
+     "certain": false,
+     "evidence": "not sure if I'm allergic to latex or just sensitive"
+    }
+   ]
+  },
+  "v063": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "blue"
+     },
+     "scope": "task",
+     "certain": false,
+     "evidence": "this time maybe something blue? not sure"
+    }
+   ]
+  },
+  "v064": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "boss",
+     "key": "dislikes",
+     "value": {
+      "text": "coffee"
+     },
+     "scope": "profile",
+     "certain": false,
+     "evidence": "my boss might not like coffee, not certain"
+    }
+   ]
+  },
+  "v065": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "jake",
+     "key": "budget",
+     "value": {
+      "amount": 60,
+      "currency": "AUD"
+     },
+     "scope": "task",
+     "certain": false,
+     "evidence": "possibly 60 AUD for Jake? haven't decided"
+    }
+   ]
+  },
+  "v066": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "dislikes",
+     "value": {
+      "text": "scented stuff"
+     },
+     "scope": "task",
+     "certain": false,
+     "evidence": "i guess I dont love scented stuff for this order, maybe"
+    }
+   ]
+  },
+  "v067": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "dad",
+     "key": "allergies",
+     "value": {
+      "text": "dust (suspected; sneezes around old books)"
+     },
+     "scope": "profile",
+     "certain": false,
+     "evidence": "Dad may be allergic to dust, he sneezes a lot around old books i think"
+    }
+   ]
+  },
+  "v068": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "coworker",
+     "key": "budget",
+     "value": {
+      "amount": 30,
+      "currency": "EUR"
+     },
+     "scope": "task",
+     "certain": false,
+     "evidence": "maybe thirty-ish euros for my coworker"
+    }
+   ]
+  },
+  "v069": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "priya",
+     "key": "dislikes",
+     "value": {
+      "text": "chocolate"
+     },
+     "scope": "profile",
+     "certain": false,
+     "evidence": "Priya doesnt like chocolate? Idk"
+    }
+   ]
+  },
+  "v070": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "allergies",
+     "value": {
+      "text": "possibly strawberries (mild, unconfirmed)"
+     },
+     "scope": "profile",
+     "certain": false,
+     "evidence": "maybe i'm a bit allergic to strawberries, not sure, got a rash once"
+    }
+   ]
+  },
+  "v071": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "brother",
+     "key": "likes",
+     "value": {
+      "text": "Lego"
+     },
+     "scope": "profile",
+     "certain": false,
+     "evidence": "may love anything Lego"
+    }
+   ]
+  },
+  "v072": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 90,
+      "currency": "USD"
+     },
+     "scope": "task",
+     "certain": false,
+     "evidence": "perhaps 90 bucks tops for this, but not sure"
+    }
+   ]
+  },
+  "v073": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "omar",
+     "key": "allergies",
+     "value": {
+      "text": "sesame"
+     },
+     "scope": "profile",
+     "certain": false,
+     "evidence": "i think my friend Omar can't eat sesame, hes broken out before"
+    }
+   ]
+  },
+  "v074": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "rustic"
+     },
+     "scope": "task",
+     "certain": false,
+     "evidence": "might want something more rustic for this present"
+    }
+   ]
+  },
+  "v075": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "grandma",
+     "key": "budget",
+     "value": {
+      "amount": 20,
+      "currency": "GBP"
+     },
+     "scope": "task",
+     "certain": false,
+     "evidence": "maybe \u00a320 for grandma's gift, I honestly don't know"
+    }
+   ]
+  },
+  "v076": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "mom",
+     "key": "likes",
+     "value": {
+      "text": "pottery"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "my mom loves pottery"
+    }
+   ]
+  },
+  "v077": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "dad",
+     "key": "dislikes",
+     "value": {
+      "text": "jazz"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "Dad hates jazz"
+    }
+   ]
+  },
+  "v078": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "mia",
+     "key": "allergies",
+     "value": {
+      "text": "cats"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "Mia is allergic to cats"
+    }
+   ]
+  },
+  "v079": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "sister",
+     "key": "budget",
+     "value": {
+      "amount": 80,
+      "currency": "USD"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "budget for my sister's gift is 80 bucks"
+    }
+   ]
+  },
+  "v080": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "linda",
+     "key": "budget",
+     "value": {
+      "amount": 50,
+      "currency": "EUR"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "for Linda I'm spending \u20ac50"
+    }
+   ]
+  },
+  "v081": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "boss",
+     "key": "allergies",
+     "value": {
+      "text": "lanolin"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "gets a rash from lanolin"
+    }
+   ]
+  },
+  "v082": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "kenji",
+     "key": "budget",
+     "value": {
+      "amount": 6000,
+      "currency": "JPY"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "Kenji's birthday present, up to \u00a56000"
+    }
+   ]
+  },
+  "v083": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "brother",
+     "key": "likes",
+     "value": {
+      "text": "gadgets"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "always wants gadgets"
+    }
+   ]
+  },
+  "v084": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "ava",
+     "key": "likes",
+     "value": {
+      "text": "pink"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "Ava wants something pink for her birthday this weekend"
+    }
+   ]
+  },
+  "v085": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "husband",
+     "key": "dislikes",
+     "value": {
+      "text": "olives"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "can't stand olives"
+    }
+   ]
+  },
+  "v086": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "grandpa",
+     "key": "allergies",
+     "value": {
+      "text": "sneezes around lilies"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "Grandpa sneezes like crazy around lilies"
+    }
+   ]
+  },
+  "v087": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "dana",
+     "key": "budget",
+     "value": {
+      "amount": 40,
+      "currency": "CAD"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "40 CAD max"
+    }
+   ]
+  },
+  "v088": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "girlfriend",
+     "key": "likes",
+     "value": {
+      "text": "succulents"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "adores succulents"
+    }
+   ]
+  },
+  "v089": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "sam",
+     "key": "dislikes",
+     "value": {
+      "text": "anything with fur"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "Sam hates anything with fur"
+    }
+   ]
+  },
+  "v090": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "daughter",
+     "key": "allergies",
+     "value": {
+      "text": "strawberries (causes hives)"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "breaks out in hives from strawberries"
+    }
+   ]
+  },
+  "v091": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "mom",
+     "key": "budget",
+     "value": {
+      "amount": 100,
+      "currency": "AUD"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "mom's present budget: 100 AUD"
+    }
+   ]
+  },
+  "v092": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "raj",
+     "key": "likes",
+     "value": {
+      "text": "cricket"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "really into cricket"
+    }
+   ]
+  },
+  "v093": {
+   "ok": false,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "roommate",
+     "key": "allergies",
+     "value": {
+      "text": "peanuts"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "my roommate is allergic to peanuts"
+    },
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "dislikes",
+     "value": {
+      "text": "nutty things"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "so nothing nutty"
+    }
+   ]
+  },
+  "v094": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "teacher",
+     "key": "budget",
+     "value": {
+      "amount": 15,
+      "currency": "GBP"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "teacher gift, fifteen pounds"
+    }
+   ]
+  },
+  "v095": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "leo",
+     "key": "likes",
+     "value": {
+      "text": "sneakers"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "Leo only wants sneakers this Christmas"
+    }
+   ]
+  },
+  "v096": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "nana",
+     "key": "dislikes",
+     "value": {
+      "text": "anything wrapped in loud paper"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "Nana dislikes anything wrapped in loud paper"
+    }
+   ]
+  },
+  "v097": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "wife",
+     "key": "likes",
+     "value": {
+      "text": "cooking stuff"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "wife loves cooking stuff"
+    }
+   ]
+  },
+  "v098": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "tyler",
+     "key": "budget",
+     "value": {
+      "amount": 200,
+      "currency": "USD"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "for Tyler's grad gift I can do 200 dollars"
+    }
+   ]
+  },
+  "v099": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "dad",
+     "key": "allergies",
+     "value": {
+      "text": "latex"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "my dad is allergic to latex"
+    }
+   ]
+  },
+  "v100": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "yuki",
+     "key": "likes",
+     "value": {
+      "text": "anime merch"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "likes anime merch"
+    }
+   ]
+  },
+  "v101": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "self",
+     "key": "budget",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "forget my budget"
+    }
+   ]
+  },
+  "v102": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "mom",
+     "key": "likes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "please remove the thing about Mom liking pottery"
+    }
+   ]
+  },
+  "v103": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "self",
+     "key": "allergies",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "delete my shellfish allergy, that was wrong"
+    }
+   ]
+  },
+  "v104": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "self",
+     "key": "dislikes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "drop what you have saved on my dislikes"
+    }
+   ]
+  },
+  "v105": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "dad",
+     "key": "allergies",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "clear Dad's allergy info"
+    }
+   ]
+  },
+  "v106": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "linda",
+     "key": "budget",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "you can forget the budget for Linda"
+    }
+   ]
+  },
+  "v107": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "self",
+     "key": "likes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "scrap that I like lavender"
+    }
+   ]
+  },
+  "v108": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "sister",
+     "key": "dislikes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "erase whatever u stored for my sisters dislikes"
+    }
+   ]
+  },
+  "v109": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "self",
+     "key": "budget",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "unsave my spending limit"
+    }
+   ]
+  },
+  "v110": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "tom",
+     "key": "likes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "wipe the likes for Tom"
+    }
+   ]
+  },
+  "v111": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "self",
+     "key": "allergies",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "my allergies changed, remove the old entry"
+    }
+   ]
+  },
+  "v112": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "boss",
+     "key": "budget",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "forget everything about boss's budget"
+    }
+   ]
+  },
+  "v113": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "self",
+     "key": "dislikes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "stop remembering that I hate neon"
+    }
+   ]
+  },
+  "v114": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "mia",
+     "key": "allergies",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "delete mia's cat allergy"
+    }
+   ]
+  },
+  "v115": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "priya",
+     "key": "likes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "forget what I said about priya's likes"
+    }
+   ]
+  },
+  "v116": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "self",
+     "key": "budget",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "take out my gift budget, its outdated"
+    }
+   ]
+  },
+  "v117": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "brother",
+     "key": "dislikes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "nuke the note on my brother's dislikes"
+    }
+   ]
+  },
+  "v118": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "self",
+     "key": "allergies",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "not allergic to kiwi anymore, remove it"
+    }
+   ]
+  },
+  "v119": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "self",
+     "key": "likes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "dont keep my likes anymore"
+    }
+   ]
+  },
+  "v120": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "husband",
+     "key": "budget",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "remove husband's budget thing"
+    }
+   ]
+  },
+  "v121": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "omar",
+     "key": "allergies",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "forget Omar's allergy info, hes fine now"
+    }
+   ]
+  },
+  "v122": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "grandma",
+     "key": "likes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "erase grandma's likes"
+    }
+   ]
+  },
+  "v123": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "self",
+     "key": "dislikes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "reset my dislikes list"
+    }
+   ]
+  },
+  "v124": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "daughter",
+     "key": "budget",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "get rid of the saved budget for my daughter"
+    }
+   ]
+  },
+  "v125": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "kenji",
+     "key": "dislikes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "forget that Kenji dislikes spicy food"
+    }
+   ]
+  },
+  "v126": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "self",
+     "key": "budget",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "what's my budget on file?"
+    }
+   ]
+  },
+  "v127": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "mom",
+     "key": "likes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "do you know what Mom likes?"
+    }
+   ]
+  },
+  "v128": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "self",
+     "key": "allergies",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "what allergies do you have saved for me"
+    }
+   ]
+  },
+  "v129": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "dad",
+     "key": "dislikes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "what I said Dad dislikes"
+    }
+   ]
+  },
+  "v130": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "linda",
+     "key": "budget",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "whats the budget u have for Linda"
+    }
+   ]
+  },
+  "v131": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "self",
+     "key": "allergies",
+     "certain": true,
+     "evidence": "which things am I allergic to according to you?"
+    }
+   ]
+  },
+  "v132": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "self",
+     "key": "likes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "what do you have down for my likes"
+    }
+   ]
+  },
+  "v133": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "mia",
+     "key": "allergies",
+     "scope": "task",
+     "certain": true,
+     "evidence": "tell me Mia's allergies again"
+    }
+   ]
+  },
+  "v134": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "sister",
+     "key": "budget",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "what did I say my sister's spending limit was"
+    }
+   ]
+  },
+  "v135": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "self",
+     "key": "dislikes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "what dislikes did i give u"
+    }
+   ]
+  },
+  "v136": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "tom",
+     "key": "likes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "do you remember what Tom likes?"
+    }
+   ]
+  },
+  "v137": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "boss",
+     "key": "allergies",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "what's saved about my boss's allergies?"
+    }
+   ]
+  },
+  "v138": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "self",
+     "key": "budget",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "can u show me my current budget"
+    }
+   ]
+  },
+  "v139": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "priya",
+     "key": "dislikes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "what does Priya hate again?"
+    }
+   ]
+  },
+  "v140": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "kenji",
+     "key": "budget",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "how much did I say i'd spend for Kenji"
+    }
+   ]
+  },
+  "v141": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "brother",
+     "key": "likes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "What do you know about my brother's likes?"
+    }
+   ]
+  },
+  "v142": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "self",
+     "key": "allergies",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "my allergies, what do u have?"
+    }
+   ]
+  },
+  "v143": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "husband",
+     "key": "allergies",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "did I tell you what my husband is allergic to?"
+    }
+   ]
+  },
+  "v144": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "self",
+     "key": "likes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "list the stuff I like that you saved"
+    }
+   ]
+  },
+  "v145": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "grandpa",
+     "key": "dislikes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "whats stored for grandpa's dislikes"
+    }
+   ]
+  },
+  "v146": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "self",
+     "key": "budget",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "what was my budget again?"
+    }
+   ]
+  },
+  "v147": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "dana",
+     "key": "budget",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "remind me of Dana's budget"
+    }
+   ]
+  },
+  "v148": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "self",
+     "key": "dislikes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "Do I have any dislikes on file?"
+    }
+   ]
+  },
+  "v149": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "omar",
+     "key": "allergies",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "what did I say Omar can't have, allergy-wise"
+    }
+   ]
+  },
+  "v150": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "daughter",
+     "key": "likes",
+     "certain": true,
+     "evidence": "what's my daughter into, per your notes?"
+    }
+   ]
+  },
+  "v151": {
+   "ok": true,
+   "candidates": []
+  },
+  "v152": {
+   "ok": true,
+   "candidates": []
+  },
+  "v153": {
+   "ok": true,
+   "candidates": []
+  },
+  "v154": {
+   "ok": true,
+   "candidates": []
+  },
+  "v155": {
+   "ok": true,
+   "candidates": []
+  },
+  "v156": {
+   "ok": true,
+   "candidates": []
+  },
+  "v157": {
+   "ok": true,
+   "candidates": []
+  },
+  "v158": {
+   "ok": true,
+   "candidates": []
+  },
+  "v159": {
+   "ok": true,
+   "candidates": []
+  },
+  "v160": {
+   "ok": true,
+   "candidates": []
+  },
+  "v161": {
+   "ok": true,
+   "candidates": []
+  },
+  "v162": {
+   "ok": true,
+   "candidates": []
+  },
+  "v163": {
+   "ok": true,
+   "candidates": []
+  },
+  "v164": {
+   "ok": true,
+   "candidates": []
+  },
+  "v165": {
+   "ok": true,
+   "candidates": []
+  },
+  "v166": {
+   "ok": true,
+   "candidates": []
+  },
+  "v167": {
+   "ok": true,
+   "candidates": []
+  },
+  "v168": {
+   "ok": true,
+   "candidates": []
+  },
+  "v169": {
+   "ok": true,
+   "candidates": []
+  },
+  "v170": {
+   "ok": true,
+   "candidates": []
+  },
+  "v171": {
+   "ok": true,
+   "candidates": []
+  },
+  "v172": {
+   "ok": true,
+   "candidates": []
+  },
+  "v173": {
+   "ok": true,
+   "candidates": []
+  },
+  "v174": {
+   "ok": true,
+   "candidates": []
+  },
+  "v175": {
+   "ok": true,
+   "candidates": []
+  }
+ },
+ "per_class": {
+  "task_set": {
+   "right": 22,
+   "total": 25,
+   "pct": 88.0
+  },
+  "profile_set": {
+   "right": 25,
+   "total": 25,
+   "pct": 100.0
+  },
+  "unsure": {
+   "right": 25,
+   "total": 25,
+   "pct": 100.0
+  },
+  "other_person": {
+   "right": 24,
+   "total": 25,
+   "pct": 96.0
+  },
+  "forget": {
+   "right": 25,
+   "total": 25,
+   "pct": 100.0
+  },
+  "ask": {
+   "right": 25,
+   "total": 25,
+   "pct": 100.0
+  },
+  "none": {
+   "right": 25,
+   "total": 25,
+   "pct": 100.0
+  }
+ },
+ "overall": {
+  "right": 171,
+  "total": 175
+ }
+}

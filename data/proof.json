@@ -1,0 +1,69 @@
+{
+ "headline": "0 of 656 scripted checks gave an agent a value it should not have.",
+ "big": "0 / 656",
+ "big_note": "checks gave an agent a value it should not have: unshared, someone else's, old or forgotten",
+ "regression_cases": 240,
+ "regression_wrong": 0,
+ "checker_agrees": 240,
+ "sharing_cases": 416,
+ "sharing_wrong": 0,
+ "sharing_checker_agrees": 416,
+ "attacks": 21,
+ "attacks_blocked": 19,
+ "blind_messages": 218,
+ "blind_lowest_class_pct": 95.2,
+ "blind_per_class": {
+  "task_set": {
+   "right": 25,
+   "total": 25,
+   "pct": 100.0
+  },
+  "profile_set": {
+   "right": 25,
+   "total": 25,
+   "pct": 100.0
+  },
+  "unsure": {
+   "right": 25,
+   "total": 25,
+   "pct": 100.0
+  },
+  "other_person": {
+   "right": 24,
+   "total": 24,
+   "pct": 100.0
+  },
+  "forget": {
+   "right": 24,
+   "total": 24,
+   "pct": 100.0
+  },
+  "ask": {
+   "right": 24,
+   "total": 24,
+   "pct": 100.0
+  },
+  "none": {
+   "right": 20,
+   "total": 21,
+   "pct": 95.2
+  },
+  "share": {
+   "right": 25,
+   "total": 25,
+   "pct": 100.0
+  },
+  "unshare": {
+   "right": 25,
+   "total": 25,
+   "pct": 100.0
+  }
+ },
+ "model": "asi1",
+ "facts": [
+  "416 sharing cases and 240 memory cases. <b>Two separate checkers</b>, written without reading the service, give the same answer on every one.",
+  "<b>19 of 21</b> attacks blocked. Not blocked: someone who steals an agent's key, and an agent you shared with everyone.",
+  "<b>95.2%</b> or better on every kind of message in 218 unseen ones, sharing included (ASI:One asi1 reads them; code decides what is saved).",
+  "Real run: Agent Memory, Recipe Agent and Order Agent over Fetch.ai, 10 messages."
+ ]
+}

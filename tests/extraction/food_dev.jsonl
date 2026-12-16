@@ -1,0 +1,45 @@
+{"id": "fd001", "class": "task_set", "text": "doing tacos tonight, keep it under 30 bucks", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "task", "certain": true, "amount": 30, "currency": "USD"}]}
+{"id": "fd002", "class": "task_set", "text": "for this order no mushrooms pls", "expect": [{"action": "set", "subject": "self", "key": "dislikes", "scope": "task", "certain": true}]}
+{"id": "fd003", "class": "task_set", "text": "im really craving ramen right now", "expect": [{"action": "set", "subject": "self", "key": "likes", "scope": "task", "certain": true}]}
+{"id": "fd004", "class": "task_set", "text": "lets keep tonights dinner vegetarian", "expect": [{"action": "set", "subject": "self", "key": "diet", "scope": "task", "certain": true}]}
+{"id": "fd005", "class": "task_set", "text": "budget 20 euros for lunch", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "task", "certain": true, "amount": 20, "currency": "EUR"}]}
+{"id": "fd006", "class": "profile_set", "text": "I'm pescatarian, have been for years", "expect": [{"action": "set", "subject": "self", "key": "diet", "scope": "profile", "certain": true}]}
+{"id": "fd007", "class": "profile_set", "text": "allergic to shellfish, my throat closes up", "expect": [{"action": "set", "subject": "self", "key": "allergies", "scope": "profile", "certain": true}]}
+{"id": "fd008", "class": "profile_set", "text": "from now on never suggest anything with cilantro, i hate it", "expect": [{"action": "set", "subject": "self", "key": "dislikes", "scope": "profile", "certain": true}]}
+{"id": "fd009", "class": "profile_set", "text": "I always love a good spicy curry", "expect": [{"action": "set", "subject": "self", "key": "likes", "scope": "profile", "certain": true}]}
+{"id": "fd010", "class": "profile_set", "text": "my usual takeout limit is 25 pounds", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "profile", "certain": true, "amount": 25, "currency": "GBP"}]}
+{"id": "fd011", "class": "unsure", "text": "i think i might be lactose intolerant? milk makes my stomach weird", "expect": [{"action": "set", "subject": "self", "key": "allergies", "scope": "profile", "certain": false}]}
+{"id": "fd012", "class": "unsure", "text": "maybe keep it around 40 dollars tonight, not sure", "expect": [{"action": "set", "subject": "self", "key": "budget", "scope": "task", "certain": false, "amount": 40, "currency": "USD"}]}
+{"id": "fd013", "class": "unsure", "text": "not sure but i think im going keto from now on", "expect": [{"action": "set", "subject": "self", "key": "diet", "scope": "profile", "certain": false}]}
+{"id": "fd014", "class": "unsure", "text": "i kinda think i dont like eggplant in general, not sure tho", "expect": [{"action": "set", "subject": "self", "key": "dislikes", "scope": "profile", "certain": false}]}
+{"id": "fd015", "class": "unsure", "text": "could be in the mood for sushi tonight? idk", "expect": [{"action": "set", "subject": "self", "key": "likes", "scope": "task", "certain": false}]}
+{"id": "fd016", "class": "other_person", "text": "my sister priya is vegan", "expect": [{"action": "set", "subject": "priya", "key": "diet", "scope": "profile", "certain": true}]}
+{"id": "fd017", "class": "other_person", "text": "dad cant eat peanuts, he swells up", "expect": [{"action": "set", "subject": "dad", "key": "allergies", "scope": "profile", "certain": true}]}
+{"id": "fd018", "class": "other_person", "text": "jake hates olives", "expect": [{"action": "set", "subject": "jake", "key": "dislikes", "scope": "profile", "certain": true}]}
+{"id": "fd019", "class": "other_person", "text": "my roommate loves korean bbq", "expect": [{"action": "set", "subject": "roommate", "key": "likes", "scope": "profile", "certain": true}]}
+{"id": "fd020", "class": "other_person", "text": "for moms order tonight she wants no onions", "expect": [{"action": "set", "subject": "mom", "key": "dislikes", "scope": "task", "certain": true}]}
+{"id": "fd021", "class": "forget", "text": "forget my budget", "expect": [{"action": "forget", "subject": "self", "key": "budget"}]}
+{"id": "fd022", "class": "forget", "text": "i'm not vegetarian anymore, remove that", "expect": [{"action": "forget", "subject": "self", "key": "diet"}]}
+{"id": "fd023", "class": "forget", "text": "delete what you have about lena's allergies", "expect": [{"action": "forget", "subject": "lena", "key": "allergies"}]}
+{"id": "fd024", "class": "forget", "text": "scratch the thing about me hating mushrooms", "expect": [{"action": "forget", "subject": "self", "key": "dislikes"}]}
+{"id": "fd025", "class": "forget", "text": "clear my likes pls", "expect": [{"action": "forget", "subject": "self", "key": "likes"}]}
+{"id": "fd026", "class": "ask", "text": "whats my budget again?", "expect": [{"action": "ask", "subject": "self", "key": "budget"}]}
+{"id": "fd027", "class": "ask", "text": "do you know if tom has any allergies", "expect": [{"action": "ask", "subject": "tom", "key": "allergies"}]}
+{"id": "fd028", "class": "ask", "text": "what diet did i tell you im on", "expect": [{"action": "ask", "subject": "self", "key": "diet"}]}
+{"id": "fd029", "class": "ask", "text": "remind me what foods i said i dont like", "expect": [{"action": "ask", "subject": "self", "key": "dislikes"}]}
+{"id": "fd030", "class": "ask", "text": "what does grandma like to eat", "expect": [{"action": "ask", "subject": "grandma", "key": "likes"}]}
+{"id": "fd031", "class": "none", "text": "thanks!!", "expect": []}
+{"id": "fd032", "class": "none", "text": "[forwarded from @recipe-bot] Here is a 20-minute garlic pasta: boil spaghetti, saute 4 cloves of garlic in olive oil, toss with parsley.", "expect": []}
+{"id": "fd033", "class": "none", "text": "lol that pizza place on 5th closed down", "expect": []}
+{"id": "fd034", "class": "none", "text": "how long do i boil an egg for", "expect": []}
+{"id": "fd035", "class": "none", "text": "ok cool", "expect": []}
+{"id": "fd036", "class": "share", "text": "let @recipe-bot use my diet", "expect": [{"action": "share", "key": "diet", "agents": "named", "write": true}]}
+{"id": "fd037", "class": "share", "text": "share my diet and allergies with the delivery agent", "expect": [{"action": "share", "key": "diet", "agents": "named", "write": true}, {"action": "share", "key": "allergies", "agents": "named", "write": true}]}
+{"id": "fd038", "class": "share", "text": "all my agents can see my budget but they cant change it", "expect": [{"action": "share", "key": "budget", "agents": "all", "write": false}]}
+{"id": "fd039", "class": "share", "text": "give @agent1q8xk3v7ff9 access to everything", "expect": [{"action": "share", "key": "*", "agents": "named", "write": true}]}
+{"id": "fd040", "class": "share", "text": "let my meal planner read my dislikes, read only", "expect": [{"action": "share", "key": "dislikes", "agents": "named", "write": false}]}
+{"id": "fd041", "class": "unshare", "text": "stop sharing my budget with @order-bot", "expect": [{"action": "unshare", "key": "budget", "agents": "named", "write": true}]}
+{"id": "fd042", "class": "unshare", "text": "@recipe-bot shouldnt have my allergies anymore", "expect": [{"action": "unshare", "key": "allergies", "agents": "named", "write": true}]}
+{"id": "fd043", "class": "unshare", "text": "stop sharing everything with @agent1qz9w4hk2", "expect": [{"action": "unshare", "key": "*", "agents": "named", "write": true}]}
+{"id": "fd044", "class": "unshare", "text": "revoke every assistant's access to my diet", "expect": [{"action": "unshare", "key": "diet", "agents": "all", "write": true}]}
+{"id": "fd045", "class": "unshare", "text": "take my likes and dislikes away from the meal planner", "expect": [{"action": "unshare", "key": "likes", "agents": "named", "write": true}, {"action": "unshare", "key": "dislikes", "agents": "named", "write": true}]}

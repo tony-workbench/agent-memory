@@ -1,0 +1,219 @@
+{
+ "model": "asi1",
+ "user": "maya",
+ "agents": {
+  "agent1q064shc7jfprxcuufkjh7u57n7ck4manqnkfufd2wvshfa33qc4mv4up7ds": "Agent Memory",
+  "agent1qdkqgyp09zcl047rfpy5xe3qk0chh2u83sr4jj89gfyng8367gx2k4r7cc0": "Recipe Agent",
+  "agent1qvf304zd80a72qzlhqrnjr3p6jg3jw52367npgr8ma9qxrpkfwm2uae6k4y": "Order Agent"
+ },
+ "steps": [
+  {
+   "id": "share",
+   "to": "Agent Memory",
+   "user_says": "Share my diet and allergies with @recipe-agent and @order-agent.",
+   "reply": "Shared your diet with 2 agent(s). Shared your allergies with 2 agent(s).",
+   "recalls": []
+  },
+  {
+   "id": "tell",
+   "to": "Recipe Agent",
+   "user_says": "I'm allergic to peanuts, and from now on I'm vegetarian.",
+   "reply": "Should I remember allergies: peanuts? Reply yes or no.",
+   "recalls": []
+  },
+  {
+   "id": "yes",
+   "to": "Recipe Agent",
+   "user_says": "yes",
+   "reply": "Saved allergies. Cook tonight: Chickpea curry. Skipped Peanut noodle bowl (contains peanuts); Chicken stir-fry (not vegetarian). diet: you told me “from now on I'm vegetarian”. allergies: you told me “I'm allergic to peanuts”.",
+   "recalls": [
+    {
+     "by": "Recipe Agent",
+     "items": [
+      {
+       "key": "diet",
+       "value": {
+        "text": "vegetarian"
+       },
+       "scope": "profile",
+       "shared": true,
+       "writer": "Recipe Agent",
+       "evidence": "from now on I'm vegetarian"
+      },
+      {
+       "key": "allergies",
+       "value": {
+        "text": "peanuts"
+       },
+       "scope": "profile",
+       "shared": true,
+       "writer": "Recipe Agent",
+       "evidence": "I'm allergic to peanuts"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "other_agent",
+   "to": "Order Agent",
+   "user_says": "Order me dinner.",
+   "reply": "Ordering: Green curry with tofu ($12). Skipped Pad Thai with chicken and peanuts (contains peanuts); Satay tofu wrap (contains peanuts). diet: you told Recipe Agent “from now on I'm vegetarian”. allergies: you told Recipe Agent “I'm allergic to peanuts”.",
+   "no_memory_pick": "Pad Thai with chicken and peanuts",
+   "recalls": [
+    {
+     "by": "Order Agent",
+     "items": [
+      {
+       "key": "diet",
+       "value": {
+        "text": "vegetarian"
+       },
+       "scope": "profile",
+       "shared": true,
+       "writer": "Recipe Agent",
+       "evidence": "from now on I'm vegetarian"
+      },
+      {
+       "key": "allergies",
+       "value": {
+        "text": "peanuts"
+       },
+       "scope": "profile",
+       "shared": true,
+       "writer": "Recipe Agent",
+       "evidence": "I'm allergic to peanuts"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "this_time",
+   "to": "Order Agent",
+   "user_says": "This time I'm craving pizza.",
+   "reply": "Ordering: Margherita pizza ($13). Skipped Pad Thai with chicken and peanuts (contains peanuts); Satay tofu wrap (contains peanuts); Grilled salmon bowl (not vegetarian). diet: you told Recipe Agent “from now on I'm vegetarian”. allergies: you told Recipe Agent “I'm allergic to peanuts”. likes this time: you told me “This time I'm craving pizza”.",
+   "no_memory_pick": "Pad Thai with chicken and peanuts",
+   "recalls": [
+    {
+     "by": "Order Agent",
+     "items": [
+      {
+       "key": "diet",
+       "value": {
+        "text": "vegetarian"
+       },
+       "scope": "profile",
+       "shared": true,
+       "writer": "Recipe Agent",
+       "evidence": "from now on I'm vegetarian"
+      },
+      {
+       "key": "allergies",
+       "value": {
+        "text": "peanuts"
+       },
+       "scope": "profile",
+       "shared": true,
+       "writer": "Recipe Agent",
+       "evidence": "I'm allergic to peanuts"
+      },
+      {
+       "key": "likes",
+       "value": {
+        "text": "pizza"
+       },
+       "scope": "task",
+       "shared": false,
+       "writer": "Order Agent",
+       "evidence": "This time I'm craving pizza"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "still",
+   "to": "Recipe Agent",
+   "user_says": "What should I cook tonight?",
+   "reply": "Cook tonight: Chickpea curry. Skipped Peanut noodle bowl (contains peanuts); Chicken stir-fry (not vegetarian). diet: you told me “from now on I'm vegetarian”. allergies: you told me “I'm allergic to peanuts”.",
+   "recalls": [
+    {
+     "by": "Recipe Agent",
+     "items": [
+      {
+       "key": "diet",
+       "value": {
+        "text": "vegetarian"
+       },
+       "scope": "profile",
+       "shared": true,
+       "writer": "Recipe Agent",
+       "evidence": "from now on I'm vegetarian"
+      },
+      {
+       "key": "allergies",
+       "value": {
+        "text": "peanuts"
+       },
+       "scope": "profile",
+       "shared": true,
+       "writer": "Recipe Agent",
+       "evidence": "I'm allergic to peanuts"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stop",
+   "to": "Agent Memory",
+   "user_says": "Stop sharing my memory with @order-agent.",
+   "reply": "Stopped sharing your memory with them.",
+   "recalls": []
+  },
+  {
+   "id": "cut_off",
+   "to": "Order Agent",
+   "user_says": "Order me dinner.",
+   "reply": "Ordering: Pad Thai with chicken and peanuts ($14).",
+   "no_memory_pick": "Pad Thai with chicken and peanuts",
+   "recalls": [
+    {
+     "by": "Order Agent",
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "forget",
+   "to": "Agent Memory",
+   "user_says": "Forget my allergies.",
+   "reply": "Forgot allergies. No agent will get it again.",
+   "recalls": []
+  },
+  {
+   "id": "after_forget",
+   "to": "Recipe Agent",
+   "user_says": "What should I cook tonight?",
+   "reply": "Cook tonight: Peanut noodle bowl. diet: you told me “from now on I'm vegetarian”.",
+   "recalls": [
+    {
+     "by": "Recipe Agent",
+     "items": [
+      {
+       "key": "diet",
+       "value": {
+        "text": "vegetarian"
+       },
+       "scope": "profile",
+       "shared": true,
+       "writer": "Recipe Agent",
+       "evidence": "from now on I'm vegetarian"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

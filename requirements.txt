@@ -1,0 +1,6 @@
+-c constraints.txt   # the exact version of every package these bring along
+uagents==0.26.1
+openai==3.71.0
+httpx==0.28.1
+pytest==9.2.0
+ruff==0.17.7

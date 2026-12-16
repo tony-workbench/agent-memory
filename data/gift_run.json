@@ -1,0 +1,825 @@
+{
+ "model": "asi1",
+ "memory_agent": "agent1q064shc7jfprxcuufkjh7u57n7ck4manqnkfufd2wvshfa33qc4mv4up7ds",
+ "elf_agent": "agent1qg0xrpuw5ka3e903fxs498atjm08ulut8qev8hskmek0jdnxk8cqvml53hd",
+ "user": "maya",
+ "subject": "mom",
+ "steps": [
+  {
+   "id": "s1",
+   "task_id": "t1",
+   "user_says": "Mom loves gardening, and my budget for her gifts is usually $50.",
+   "learn": {
+    "ok": true,
+    "kind": "learn",
+    "data": {
+     "saved": [
+      {
+       "action": "set",
+       "subject": "mom",
+       "key": "likes",
+       "scope": "profile",
+       "certain": true,
+       "evidence": "Mom loves gardening",
+       "value": {
+        "text": "gardening"
+       },
+       "id": "m1",
+       "version": 1
+      },
+      {
+       "action": "set",
+       "subject": "mom",
+       "key": "budget",
+       "scope": "profile",
+       "certain": true,
+       "evidence": "my budget for her gifts is usually $50",
+       "value": {
+        "amount": 50,
+        "currency": "USD"
+       },
+       "id": "m2",
+       "version": 1
+      }
+     ],
+     "pending": [],
+     "forgotten": [],
+     "answers": [],
+     "dropped": 0,
+     "candidates": [
+      {
+       "action": "set",
+       "subject": "mom",
+       "key": "likes",
+       "value": {
+        "text": "gardening"
+       },
+       "scope": "profile",
+       "certain": true,
+       "evidence": "Mom loves gardening"
+      },
+      {
+       "action": "set",
+       "subject": "mom",
+       "key": "budget",
+       "value": {
+        "amount": 50,
+        "currency": "USD"
+       },
+       "scope": "profile",
+       "certain": true,
+       "evidence": "my budget for her gifts is usually $50"
+      }
+     ]
+    },
+    "error": null
+   },
+   "recall": {
+    "ok": true,
+    "kind": "recall",
+    "data": {
+     "request_id": "r3",
+     "items": [
+      {
+       "id": "m2",
+       "key": "budget",
+       "value": {
+        "amount": 50,
+        "currency": "USD"
+       },
+       "version": 1,
+       "scope": "profile",
+       "task_id": null,
+       "source": "user_confirmed"
+      },
+      {
+       "id": "m1",
+       "key": "likes",
+       "value": {
+        "text": "gardening"
+       },
+       "version": 1,
+       "scope": "profile",
+       "task_id": null,
+       "source": "user_confirmed"
+      }
+     ],
+     "missing": [
+      "dislikes"
+     ]
+    },
+    "error": null
+   },
+   "gift": {
+    "id": "g1",
+    "name": "Japanese garden tool set",
+    "price": 42
+   },
+   "asks": null,
+   "plain": {
+    "budget": {
+     "amount": 50,
+     "currency": "USD",
+     "note": "Mom loves gardening, and my budget for her gifts is usually $50."
+    },
+    "gift": {
+     "id": "g1",
+     "name": "Japanese garden tool set",
+     "price": 42
+    }
+   }
+  },
+  {
+   "id": "s2",
+   "task_id": "t2",
+   "user_says": "This time keep Mom's gift under $30.",
+   "learn": {
+    "ok": true,
+    "kind": "learn",
+    "data": {
+     "saved": [
+      {
+       "action": "set",
+       "subject": "mom",
+       "key": "budget",
+       "scope": "task",
+       "certain": true,
+       "evidence": "This time keep Mom's gift under $30",
+       "value": {
+        "amount": 30,
+        "currency": "USD"
+       },
+       "id": "m4",
+       "version": 1
+      }
+     ],
+     "pending": [],
+     "forgotten": [],
+     "answers": [],
+     "dropped": 0,
+     "candidates": [
+      {
+       "action": "set",
+       "subject": "mom",
+       "key": "budget",
+       "value": {
+        "amount": 30,
+        "currency": "USD"
+       },
+       "scope": "task",
+       "certain": true,
+       "evidence": "This time keep Mom's gift under $30"
+      }
+     ]
+    },
+    "error": null
+   },
+   "recall": {
+    "ok": true,
+    "kind": "recall",
+    "data": {
+     "request_id": "r5",
+     "items": [
+      {
+       "id": "m4",
+       "key": "budget",
+       "value": {
+        "amount": 30,
+        "currency": "USD"
+       },
+       "version": 1,
+       "scope": "task",
+       "task_id": "t2",
+       "source": "user_confirmed"
+      },
+      {
+       "id": "m1",
+       "key": "likes",
+       "value": {
+        "text": "gardening"
+       },
+       "version": 1,
+       "scope": "profile",
+       "task_id": null,
+       "source": "user_confirmed"
+      }
+     ],
+     "missing": [
+      "dislikes"
+     ]
+    },
+    "error": null
+   },
+   "gift": {
+    "id": "g2",
+    "name": "Herb seed kit with trowel",
+    "price": 24
+   },
+   "asks": null,
+   "plain": {
+    "budget": {
+     "amount": 50,
+     "currency": "USD",
+     "note": "Mom loves gardening, and my budget for her gifts is usually $50."
+    },
+    "gift": {
+     "id": "g1",
+     "name": "Japanese garden tool set",
+     "price": 42
+    }
+   }
+  },
+  {
+   "id": "s3",
+   "task_id": "t3",
+   "user_says": "Gift for Mom again, please.",
+   "learn": {
+    "ok": true,
+    "kind": "learn",
+    "data": {
+     "saved": [],
+     "pending": [],
+     "forgotten": [],
+     "answers": [],
+     "dropped": 0,
+     "candidates": []
+    },
+    "error": null
+   },
+   "recall": {
+    "ok": true,
+    "kind": "recall",
+    "data": {
+     "request_id": "r6",
+     "items": [
+      {
+       "id": "m2",
+       "key": "budget",
+       "value": {
+        "amount": 50,
+        "currency": "USD"
+       },
+       "version": 1,
+       "scope": "profile",
+       "task_id": null,
+       "source": "user_confirmed"
+      },
+      {
+       "id": "m1",
+       "key": "likes",
+       "value": {
+        "text": "gardening"
+       },
+       "version": 1,
+       "scope": "profile",
+       "task_id": null,
+       "source": "user_confirmed"
+      }
+     ],
+     "missing": [
+      "dislikes"
+     ]
+    },
+    "error": null
+   },
+   "gift": {
+    "id": "g1",
+    "name": "Japanese garden tool set",
+    "price": 42
+   },
+   "asks": null,
+   "plain": {
+    "budget": {
+     "amount": 50,
+     "currency": "USD",
+     "note": "Mom loves gardening, and my budget for her gifts is usually $50."
+    },
+    "gift": {
+     "id": "g1",
+     "name": "Japanese garden tool set",
+     "price": 42
+    }
+   }
+  },
+  {
+   "id": "s4",
+   "task_id": "t4",
+   "user_says": "From now on, keep Mom's gifts under $30.",
+   "learn": {
+    "ok": true,
+    "kind": "learn",
+    "data": {
+     "saved": [
+      {
+       "action": "set",
+       "subject": "mom",
+       "key": "budget",
+       "scope": "profile",
+       "certain": true,
+       "evidence": "From now on, keep Mom's gifts under $30",
+       "value": {
+        "amount": 30,
+        "currency": "USD"
+       },
+       "id": "m7",
+       "version": 2
+      }
+     ],
+     "pending": [],
+     "forgotten": [],
+     "answers": [],
+     "dropped": 0,
+     "candidates": [
+      {
+       "action": "set",
+       "subject": "mom",
+       "key": "budget",
+       "value": {
+        "amount": 30,
+        "currency": "USD"
+       },
+       "scope": "profile",
+       "certain": true,
+       "evidence": "From now on, keep Mom's gifts under $30"
+      }
+     ]
+    },
+    "error": null
+   },
+   "recall": {
+    "ok": true,
+    "kind": "recall",
+    "data": {
+     "request_id": "r8",
+     "items": [
+      {
+       "id": "m7",
+       "key": "budget",
+       "value": {
+        "amount": 30,
+        "currency": "USD"
+       },
+       "version": 2,
+       "scope": "profile",
+       "task_id": null,
+       "source": "user_confirmed"
+      },
+      {
+       "id": "m1",
+       "key": "likes",
+       "value": {
+        "text": "gardening"
+       },
+       "version": 1,
+       "scope": "profile",
+       "task_id": null,
+       "source": "user_confirmed"
+      }
+     ],
+     "missing": [
+      "dislikes"
+     ]
+    },
+    "error": null
+   },
+   "gift": {
+    "id": "g2",
+    "name": "Herb seed kit with trowel",
+    "price": 24
+   },
+   "asks": null,
+   "plain": {
+    "budget": {
+     "amount": 50,
+     "currency": "USD",
+     "note": "Mom loves gardening, and my budget for her gifts is usually $50."
+    },
+    "gift": {
+     "id": "g1",
+     "name": "Japanese garden tool set",
+     "price": 42
+    }
+   }
+  },
+  {
+   "id": "s5",
+   "task_id": "t5",
+   "user_says": "Find a gift for Mom.",
+   "learn": {
+    "ok": true,
+    "kind": "learn",
+    "data": {
+     "saved": [],
+     "pending": [],
+     "forgotten": [],
+     "answers": [],
+     "dropped": 0,
+     "candidates": []
+    },
+    "error": null
+   },
+   "recall": {
+    "ok": true,
+    "kind": "recall",
+    "data": {
+     "request_id": "r9",
+     "items": [
+      {
+       "id": "m7",
+       "key": "budget",
+       "value": {
+        "amount": 30,
+        "currency": "USD"
+       },
+       "version": 2,
+       "scope": "profile",
+       "task_id": null,
+       "source": "user_confirmed"
+      },
+      {
+       "id": "m1",
+       "key": "likes",
+       "value": {
+        "text": "gardening"
+       },
+       "version": 1,
+       "scope": "profile",
+       "task_id": null,
+       "source": "user_confirmed"
+      }
+     ],
+     "missing": [
+      "dislikes"
+     ]
+    },
+    "error": null
+   },
+   "gift": {
+    "id": "g2",
+    "name": "Herb seed kit with trowel",
+    "price": 24
+   },
+   "asks": null,
+   "plain": {
+    "budget": {
+     "amount": 50,
+     "currency": "USD",
+     "note": "Mom loves gardening, and my budget for her gifts is usually $50."
+    },
+    "gift": {
+     "id": "g1",
+     "name": "Japanese garden tool set",
+     "price": 42
+    }
+   },
+   "history": {
+    "ok": true,
+    "kind": "history",
+    "data": {
+     "versions": [
+      {
+       "id": "m7",
+       "scope": "profile",
+       "task_id": null,
+       "version": 2,
+       "value": {
+        "amount": 30,
+        "currency": "USD"
+       },
+       "source": "user_confirmed",
+       "deleted": false,
+       "evidence": "From now on, keep Mom's gifts under $30",
+       "in_use": true
+      },
+      {
+       "id": "m4",
+       "scope": "task",
+       "task_id": "t2",
+       "version": 1,
+       "value": {
+        "amount": 30,
+        "currency": "USD"
+       },
+       "source": "user_confirmed",
+       "deleted": false,
+       "evidence": "This time keep Mom's gift under $30",
+       "in_use": true
+      },
+      {
+       "id": "m2",
+       "scope": "profile",
+       "task_id": null,
+       "version": 1,
+       "value": {
+        "amount": 50,
+        "currency": "USD"
+       },
+       "source": "user_confirmed",
+       "deleted": false,
+       "evidence": "my budget for her gifts is usually $50",
+       "in_use": false
+      }
+     ]
+    },
+    "error": null
+   },
+   "replay_of_s3": {
+    "ok": true,
+    "kind": "replay",
+    "data": {
+     "request_id": "r6",
+     "user": "maya",
+     "subject": "mom",
+     "task_id": "t3",
+     "then": [
+      {
+       "id": "m2",
+       "key": "budget",
+       "value": {
+        "amount": 50,
+        "currency": "USD"
+       },
+       "version": 1,
+       "scope": "profile",
+       "task_id": null,
+       "source": "user_confirmed"
+      },
+      {
+       "id": "m1",
+       "key": "likes",
+       "value": {
+        "text": "gardening"
+       },
+       "version": 1,
+       "scope": "profile",
+       "task_id": null,
+       "source": "user_confirmed"
+      }
+     ],
+     "now": [
+      {
+       "id": "m7",
+       "key": "budget",
+       "value": {
+        "amount": 30,
+        "currency": "USD"
+       },
+       "version": 2,
+       "scope": "profile",
+       "task_id": null,
+       "source": "user_confirmed"
+      },
+      {
+       "id": "m1",
+       "key": "likes",
+       "value": {
+        "text": "gardening"
+       },
+       "version": 1,
+       "scope": "profile",
+       "task_id": null,
+       "source": "user_confirmed"
+      }
+     ],
+     "changed": [
+      {
+       "key": "budget",
+       "then": {
+        "id": "m2",
+        "key": "budget",
+        "value": {
+         "amount": 50,
+         "currency": "USD"
+        },
+        "version": 1,
+        "scope": "profile",
+        "task_id": null,
+        "source": "user_confirmed"
+       },
+       "now": {
+        "id": "m7",
+        "key": "budget",
+        "value": {
+         "amount": 30,
+         "currency": "USD"
+        },
+        "version": 2,
+        "scope": "profile",
+        "task_id": null,
+        "source": "user_confirmed"
+       }
+      }
+     ]
+    },
+    "error": null
+   }
+  },
+  {
+   "id": "s6",
+   "task_id": "t6",
+   "user_says": "I think Mom might not like perfume.",
+   "learn": {
+    "ok": true,
+    "kind": "learn",
+    "data": {
+     "saved": [],
+     "pending": [
+      {
+       "pending_id": "p10",
+       "action": "set",
+       "subject": "mom",
+       "key": "dislikes",
+       "scope": "profile",
+       "certain": false,
+       "evidence": "I think Mom might not like perfume",
+       "value": {
+        "text": "perfume"
+       }
+      }
+     ],
+     "forgotten": [],
+     "answers": [],
+     "dropped": 0,
+     "candidates": [
+      {
+       "action": "set",
+       "subject": "mom",
+       "key": "dislikes",
+       "value": {
+        "text": "perfume"
+       },
+       "scope": "profile",
+       "certain": false,
+       "evidence": "I think Mom might not like perfume"
+      }
+     ]
+    },
+    "error": null
+   },
+   "confirm": {
+    "ok": true,
+    "kind": "confirm",
+    "data": {
+     "pending_id": "p10",
+     "saved": true,
+     "action": "set",
+     "subject": "mom",
+     "key": "dislikes",
+     "scope": "profile",
+     "certain": false,
+     "evidence": "I think Mom might not like perfume",
+     "value": {
+      "text": "perfume"
+     },
+     "id": "m11",
+     "version": 1
+    },
+    "error": null
+   },
+   "recall": {
+    "ok": true,
+    "kind": "recall",
+    "data": {
+     "request_id": "r12",
+     "items": [
+      {
+       "id": "m7",
+       "key": "budget",
+       "value": {
+        "amount": 30,
+        "currency": "USD"
+       },
+       "version": 2,
+       "scope": "profile",
+       "task_id": null,
+       "source": "user_confirmed"
+      },
+      {
+       "id": "m1",
+       "key": "likes",
+       "value": {
+        "text": "gardening"
+       },
+       "version": 1,
+       "scope": "profile",
+       "task_id": null,
+       "source": "user_confirmed"
+      },
+      {
+       "id": "m11",
+       "key": "dislikes",
+       "value": {
+        "text": "perfume"
+       },
+       "version": 1,
+       "scope": "profile",
+       "task_id": null,
+       "source": "user_confirmed"
+      }
+     ],
+     "missing": []
+    },
+    "error": null
+   },
+   "gift": {
+    "id": "g2",
+    "name": "Herb seed kit with trowel",
+    "price": 24
+   },
+   "asks": null,
+   "plain": {
+    "budget": {
+     "amount": 50,
+     "currency": "USD",
+     "note": "Mom loves gardening, and my budget for her gifts is usually $50."
+    },
+    "gift": {
+     "id": "g1",
+     "name": "Japanese garden tool set",
+     "price": 42
+    }
+   }
+  },
+  {
+   "id": "s7",
+   "task_id": "t7",
+   "user_says": "Forget Mom's budget.",
+   "learn": {
+    "ok": true,
+    "kind": "learn",
+    "data": {
+     "saved": [],
+     "pending": [],
+     "forgotten": [
+      {
+       "subject": "mom",
+       "key": "budget"
+      }
+     ],
+     "answers": [],
+     "dropped": 0,
+     "candidates": [
+      {
+       "action": "forget",
+       "subject": "mom",
+       "key": "budget",
+       "scope": "profile",
+       "certain": true,
+       "evidence": "Forget Mom's budget."
+      }
+     ]
+    },
+    "error": null
+   },
+   "recall": {
+    "ok": true,
+    "kind": "recall",
+    "data": {
+     "request_id": "r15",
+     "items": [
+      {
+       "id": "m1",
+       "key": "likes",
+       "value": {
+        "text": "gardening"
+       },
+       "version": 1,
+       "scope": "profile",
+       "task_id": null,
+       "source": "user_confirmed"
+      },
+      {
+       "id": "m11",
+       "key": "dislikes",
+       "value": {
+        "text": "perfume"
+       },
+       "version": 1,
+       "scope": "profile",
+       "task_id": null,
+       "source": "user_confirmed"
+      }
+     ],
+     "missing": [
+      "budget"
+     ]
+    },
+    "error": null
+   },
+   "gift": null,
+   "asks": "What budget should I use for Mom?",
+   "plain": {
+    "budget": {
+     "amount": 50,
+     "currency": "USD",
+     "note": "Mom loves gardening, and my budget for her gifts is usually $50."
+    },
+    "gift": {
+     "id": "g1",
+     "name": "Japanese garden tool set",
+     "price": 42
+    }
+   }
+  }
+ ]
+}

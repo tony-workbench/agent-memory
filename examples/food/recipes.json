@@ -1,0 +1,7 @@
+[
+ {"id": "r1", "name": "Peanut noodle bowl", "diets": ["vegetarian", "vegan", "pescatarian", "any"], "contains": ["peanuts", "gluten"]},
+ {"id": "r2", "name": "Chicken stir-fry", "diets": ["any"], "contains": ["soy"]},
+ {"id": "r3", "name": "Chickpea curry", "diets": ["vegetarian", "vegan", "pescatarian", "any"], "contains": []},
+ {"id": "r4", "name": "Mushroom risotto", "diets": ["vegetarian", "pescatarian", "any"], "contains": ["dairy"]},
+ {"id": "r5", "name": "Salmon tacos", "diets": ["pescatarian", "any"], "contains": ["fish", "gluten"]}
+]

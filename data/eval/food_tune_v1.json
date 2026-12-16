@@ -1,0 +1,3067 @@
+{
+ "model": "asi1",
+ "results": {
+  "fb001": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 45,
+      "currency": "USD"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "cap it at 45 dollars"
+    }
+   ]
+  },
+  "fb002": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "diet",
+     "value": {
+      "text": "meatless"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "tonite i wanna go meatless"
+    }
+   ]
+  },
+  "fb003": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "burger"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "dying for a burger rn"
+    }
+   ]
+  },
+  "fb004": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "dislikes",
+     "value": {
+      "text": "pickles"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "no pickles on this one"
+    }
+   ]
+  },
+  "fb005": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 3000,
+      "currency": "JPY"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "spend max \u00a53000 on lunch today"
+    }
+   ]
+  },
+  "fb006": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 60,
+      "currency": "USD"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "budget 60"
+    }
+   ]
+  },
+  "fb007": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "diet",
+     "value": {
+      "text": "low carb"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "should be low carb"
+    }
+   ]
+  },
+  "fb008": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "dislikes",
+     "value": {
+      "text": "olives"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "hold the olives on this pizza"
+    }
+   ]
+  },
+  "fb009": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "dumplings"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "feeling like dumplings for dinner"
+    }
+   ]
+  },
+  "fb010": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 50,
+      "currency": "GBP"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "keep the grocery run under fifty quid"
+    }
+   ]
+  },
+  "fb011": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "dislikes",
+     "value": {
+      "text": "coconut"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "skip anything w coconut in tonight's curry"
+    }
+   ]
+  },
+  "fb012": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "pho"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "want pho tonite so bad"
+    }
+   ]
+  },
+  "fb013": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "diet",
+     "value": {
+      "text": "halal"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "make this order halal, my coworkers are joining"
+    }
+   ]
+  },
+  "fb014": {
+   "ok": false,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 35,
+      "currency": "CAD"
+     },
+     "scope": "task",
+     "certain": false,
+     "evidence": "around 35 CAD for the sushi platter"
+    }
+   ]
+  },
+  "fb015": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "dislikes",
+     "value": {
+      "text": "tomato"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "no tomato in my salad today"
+    }
+   ]
+  },
+  "fb016": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "tacos"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "tacos tacos tacos. thats the mood today"
+    }
+   ]
+  },
+  "fb017": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "diet",
+     "value": {
+      "text": "vegan"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "keep it vegan for the potluck saturday"
+    }
+   ]
+  },
+  "fb018": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 25,
+      "currency": "USD"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "twenty five bucks max for delivery tonight"
+    }
+   ]
+  },
+  "fb019": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "dislikes",
+     "value": {
+      "text": "seafood"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "not feelin seafood tonight"
+    }
+   ]
+  },
+  "fb020": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 40,
+      "currency": "AUD"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "budget for dinner: 40 AUD"
+    }
+   ]
+  },
+  "fb021": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "churros"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "need churros. now."
+    }
+   ]
+  },
+  "fb022": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "dislikes",
+     "value": {
+      "text": "jalape\u00f1os"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "leave the jalape\u00f1os off this time"
+    }
+   ]
+  },
+  "fb023": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 15,
+      "currency": "EUR"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "15 euro limit for the bakery order"
+    }
+   ]
+  },
+  "fb024": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "mac n cheese"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "i want a huge bowl of mac n cheese for lunch"
+    }
+   ]
+  },
+  "fb025": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "dislikes",
+     "value": {
+      "text": "raw onion"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "no raw onion please"
+    }
+   ]
+  },
+  "fb026": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "diet",
+     "value": {
+      "text": "vegan"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "im vegan"
+    }
+   ]
+  },
+  "fb027": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "allergies",
+     "value": {
+      "text": "peanuts"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "peanuts make my lips swell up"
+    }
+   ]
+  },
+  "fb028": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "diet",
+     "value": {
+      "text": "halal"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "i keep halal"
+    }
+   ]
+  },
+  "fb029": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "allergies",
+     "value": {
+      "text": "kiwi"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "never put kiwi in anything for me, my mouth gets itchy"
+    }
+   ]
+  },
+  "fb030": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 30,
+      "currency": "USD"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "rule for every order: stay under $30"
+    }
+   ]
+  },
+  "fb031": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "diet",
+     "value": {
+      "text": "kosher"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "eaten kosher my whole life"
+    }
+   ]
+  },
+  "fb032": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "allergies",
+     "value": {
+      "text": "sesame"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "sesame gives me hives"
+    }
+   ]
+  },
+  "fb033": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "diet",
+     "value": {
+      "text": "no pork"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "i dont eat pork. ever."
+    }
+   ]
+  },
+  "fb034": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "miso"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "big fan of anything with miso, always have been"
+    }
+   ]
+  },
+  "fb035": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "dislikes",
+     "value": {
+      "text": "blue cheese"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "blue cheese is disgusting, remember that"
+    }
+   ]
+  },
+  "fb036": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 120,
+      "currency": "EUR"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "going forward my weekly grocery budget is 120 euros"
+    }
+   ]
+  },
+  "fb037": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "allergies",
+     "value": {
+      "text": "rash from strawberries"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "i get a rash from strawberries"
+    }
+   ]
+  },
+  "fb038": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "diet",
+     "value": {
+      "text": "keto"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "keto for 6 months now and sticking with it"
+    }
+   ]
+  },
+  "fb039": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "dark chocolate"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "dark chocolate is my weakness, generally"
+    }
+   ]
+  },
+  "fb040": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "dislikes",
+     "value": {
+      "text": "liver"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "cant stand liver, dont ever recommend it"
+    }
+   ]
+  },
+  "fb041": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "allergies",
+     "value": {
+      "text": "eggs - serious allergy, can't breathe properly"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "eggs = cant breathe properly. serious allergy"
+    }
+   ]
+  },
+  "fb042": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 1500,
+      "currency": "JPY"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "my standing lunch budget is 1500 yen"
+    }
+   ]
+  },
+  "fb043": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "diet",
+     "value": {
+      "text": "vegetarian"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "vegetarian since college, plz always remember"
+    }
+   ]
+  },
+  "fb044": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "lamb"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "lamb is my all time favorite meat"
+    }
+   ]
+  },
+  "fb045": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "dislikes",
+     "value": {
+      "text": "super sugary stuff"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "always avoid super sugary stuff, i hate it"
+    }
+   ]
+  },
+  "fb046": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "allergies",
+     "value": {
+      "text": "walnuts (throat gets scratchy and tight)"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "throat gets scratchy and tight with walnuts"
+    }
+   ]
+  },
+  "fb047": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 20,
+      "currency": "CAD"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "every friday the pizza budget is 20 cad"
+    }
+   ]
+  },
+  "fb048": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "thai basil"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "i put thai basil in everything, love it"
+    }
+   ]
+  },
+  "fb049": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "dislikes",
+     "value": {
+      "text": "coriander"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "coriander tastes like soap to me, permanently banned"
+    }
+   ]
+  },
+  "fb050": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "diet",
+     "value": {
+      "text": "no dairy"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "no dairy for me going forward, im cutting it out"
+    }
+   ]
+  },
+  "fb051": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 50,
+      "currency": "USD"
+     },
+     "scope": "task",
+     "certain": false,
+     "evidence": "maybe like 50 bucks for tonight"
+    }
+   ]
+  },
+  "fb052": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "allergies",
+     "value": {
+      "text": "cashews"
+     },
+     "scope": "profile",
+     "certain": false,
+     "evidence": "i might be allergic to cashews?? my mouth tingled last time"
+    }
+   ]
+  },
+  "fb053": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "diet",
+     "value": {
+      "text": "vegetarian"
+     },
+     "scope": "profile",
+     "certain": false,
+     "evidence": "thinking about going vegetarian for good, not 100% tho"
+    }
+   ]
+  },
+  "fb054": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "dislikes",
+     "value": {
+      "text": "brussels sprouts"
+     },
+     "scope": "profile",
+     "certain": false,
+     "evidence": "probably dont like brussels sprouts in general"
+    }
+   ]
+  },
+  "fb055": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "spicy"
+     },
+     "scope": "task",
+     "certain": false,
+     "evidence": "maybe something spicy tonight, idk"
+    }
+   ]
+  },
+  "fb056": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 30,
+      "currency": "GBP"
+     },
+     "scope": "task",
+     "certain": false,
+     "evidence": "lets say 30 i guess"
+    }
+   ]
+  },
+  "fb057": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "allergies",
+     "value": {
+      "text": "possibly gluten - bread makes me bloated and itchy sometimes"
+     },
+     "scope": "profile",
+     "certain": false,
+     "evidence": "bread makes me bloated and itchy sometimes, not sure"
+    }
+   ]
+  },
+  "fb058": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "diet",
+     "value": {
+      "text": "pescatarian"
+     },
+     "scope": "profile",
+     "certain": false,
+     "evidence": "im sorta pescatarian these days"
+    }
+   ]
+  },
+  "fb059": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 2000,
+      "currency": "JPY"
+     },
+     "scope": "task",
+     "certain": false,
+     "evidence": "perhaps around 2000 yen"
+    }
+   ]
+  },
+  "fb060": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "indian"
+     },
+     "scope": "task",
+     "certain": false,
+     "evidence": "idk if im in the mood for indian tonight, maybe"
+    }
+   ]
+  },
+  "fb061": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "dislikes",
+     "value": {
+      "text": "okra"
+     },
+     "scope": "profile",
+     "certain": false,
+     "evidence": "pretty sure i hate okra"
+    }
+   ]
+  },
+  "fb062": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "diet",
+     "value": {
+      "text": "halal"
+     },
+     "scope": "profile",
+     "certain": false,
+     "evidence": "go halal from now on, still deciding"
+    }
+   ]
+  },
+  "fb063": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "allergies",
+     "value": {
+      "text": "shrimp might be causing hives"
+     },
+     "scope": "profile",
+     "certain": false,
+     "evidence": "shrimp might be giving me hives, not certain"
+    }
+   ]
+  },
+  "fb064": {
+   "ok": false,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 90,
+      "currency": "AUD"
+     },
+     "scope": "task",
+     "certain": false,
+     "evidence": "maybe keep weekly groceries around 90 AUD? still figuring it out"
+    }
+   ]
+  },
+  "fb065": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "mango"
+     },
+     "scope": "profile",
+     "certain": false,
+     "evidence": "im into mango in general"
+    }
+   ]
+  },
+  "fb066": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "dislikes",
+     "value": {
+      "text": "mushrooms"
+     },
+     "scope": "task",
+     "certain": false,
+     "evidence": "no mushrooms tonight maybe? eh not sure"
+    }
+   ]
+  },
+  "fb067": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "diet",
+     "value": {
+      "text": "no red meat"
+     },
+     "scope": "profile",
+     "certain": false,
+     "evidence": "cutting out red meat for good, havent decided"
+    }
+   ]
+  },
+  "fb068": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 40,
+      "currency": "EUR"
+     },
+     "scope": "task",
+     "certain": false,
+     "evidence": "40 euros-ish for the order?? dunno"
+    }
+   ]
+  },
+  "fb069": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "ramen"
+     },
+     "scope": "task",
+     "certain": false,
+     "evidence": "kinda feel like ramen maybe"
+    }
+   ]
+  },
+  "fb070": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "allergies",
+     "value": {
+      "text": "possibly soy (face got puffy)"
+     },
+     "scope": "profile",
+     "certain": false,
+     "evidence": "i could be allergic to soy, my face got puffy, idk tho"
+    }
+   ]
+  },
+  "fb071": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "dislikes",
+     "value": {
+      "text": "anchovies"
+     },
+     "scope": "profile",
+     "certain": false,
+     "evidence": "not positive but i think anchovies are gross"
+    }
+   ]
+  },
+  "fb072": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "diet",
+     "value": {
+      "text": "plant-based"
+     },
+     "scope": "task",
+     "certain": false,
+     "evidence": "maybe go plant based for this dinner"
+    }
+   ]
+  },
+  "fb073": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "budget",
+     "value": {
+      "amount": 25,
+      "currency": "CAD"
+     },
+     "scope": "task",
+     "certain": false,
+     "evidence": "25 probably"
+    }
+   ]
+  },
+  "fb074": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "likes",
+     "value": {
+      "text": "falafel"
+     },
+     "scope": "task",
+     "certain": false,
+     "evidence": "might be into falafel tonight, not sure yet"
+    }
+   ]
+  },
+  "fb075": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "self",
+     "key": "diet",
+     "value": {
+      "text": "mostly keto, on and off"
+     },
+     "scope": "profile",
+     "certain": false,
+     "evidence": "i suppose im mostly keto?? sort of on and off"
+    }
+   ]
+  },
+  "fb076": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "emma",
+     "key": "diet",
+     "value": {
+      "text": "gluten free"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "my wife emma is gluten free"
+    }
+   ]
+  },
+  "fb077": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "son",
+     "key": "allergies",
+     "value": {
+      "text": "eggs"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "breaks out in hives from eggs"
+    }
+   ]
+  },
+  "fb078": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "carlos",
+     "key": "likes",
+     "value": {
+      "text": "spicy wings"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "loves spicy wings"
+    }
+   ]
+  },
+  "fb079": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "grandpa",
+     "key": "diet",
+     "value": {
+      "text": "no pork"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "grandpa doesnt eat pork"
+    }
+   ]
+  },
+  "fb080": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "boss",
+     "key": "dislikes",
+     "value": {
+      "text": "garlic"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "my boss hates garlic"
+    }
+   ]
+  },
+  "fb081": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "aiko",
+     "key": "allergies",
+     "value": {
+      "text": "buckwheat"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "allergic to buckwheat"
+    }
+   ]
+  },
+  "fb082": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "brother",
+     "key": "diet",
+     "value": {
+      "text": "keto"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "my brother is doing keto"
+    }
+   ]
+  },
+  "fb083": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "nina",
+     "key": "dislikes",
+     "value": {
+      "text": "cilantro"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "cant stand cilantro"
+    }
+   ]
+  },
+  "fb084": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "girlfriend",
+     "key": "likes",
+     "value": {
+      "text": "tiramisu"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "my girlfriend adores tiramisu"
+    }
+   ]
+  },
+  "fb085": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "mom",
+     "key": "budget",
+     "value": {
+      "amount": 20,
+      "currency": "USD"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "never spends more than 20 bucks on takeout"
+    }
+   ]
+  },
+  "fb086": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "ben",
+     "key": "diet",
+     "value": {
+      "text": "vegetarian"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "ben is vegetarian"
+    }
+   ]
+  },
+  "fb087": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "daughter",
+     "key": "allergies",
+     "value": {
+      "text": "tomatoes"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "gets a rash from tomatoes"
+    }
+   ]
+  },
+  "fb088": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "omar",
+     "key": "diet",
+     "value": {
+      "text": "halal"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "omar keeps halal"
+    }
+   ]
+  },
+  "fb089": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "flatmate",
+     "key": "dislikes",
+     "value": {
+      "text": "anchovies"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "despises anchovies"
+    }
+   ]
+  },
+  "fb090": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "sofia",
+     "key": "likes",
+     "value": {
+      "text": "paella"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "sofia's favorite food is paella"
+    }
+   ]
+  },
+  "fb091": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "uncle",
+     "key": "allergies",
+     "value": {
+      "text": "shrimp (causes lip swelling)"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "lips swell up from shrimp"
+    }
+   ]
+  },
+  "fb092": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "lucas",
+     "key": "likes",
+     "value": {
+      "text": "extra cheese on his pizza"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "lucas wants extra cheese on his pizza tonight"
+    }
+   ]
+  },
+  "fb093": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "hannah",
+     "key": "diet",
+     "value": {
+      "text": "no beef"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "hannah wont eat beef"
+    }
+   ]
+  },
+  "fb094": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "dad",
+     "key": "budget",
+     "value": {
+      "amount": 12,
+      "currency": "GBP"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "dads lunch budget is 12 pounds"
+    }
+   ]
+  },
+  "fb095": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "nephew",
+     "key": "likes",
+     "value": {
+      "text": "chicken nuggets"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "obsessed with chicken nuggets"
+    }
+   ]
+  },
+  "fb096": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "mei",
+     "key": "dislikes",
+     "value": {
+      "text": "durian"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "doesnt like durian at all"
+    }
+   ]
+  },
+  "fb097": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "partner",
+     "key": "dislikes",
+     "value": {
+      "text": "onion"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "doesnt want any onion in tonights stir fry"
+    }
+   ]
+  },
+  "fb098": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "zoe",
+     "key": "diet",
+     "value": {
+      "text": "pescatarian"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "zoe is pescatarian"
+    }
+   ]
+  },
+  "fb099": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "aunt",
+     "key": "allergies",
+     "value": {
+      "text": "almonds"
+     },
+     "scope": "profile",
+     "certain": true,
+     "evidence": "gets itchy from almonds"
+    }
+   ]
+  },
+  "fb100": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "set",
+     "subject": "kenji",
+     "key": "budget",
+     "value": {
+      "amount": 4000,
+      "currency": "JPY"
+     },
+     "scope": "task",
+     "certain": true,
+     "evidence": "kenji's dinner budget is 4000 yen"
+    }
+   ]
+  },
+  "fb101": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "self",
+     "key": "budget",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "wipe my budget"
+    }
+   ]
+  },
+  "fb102": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "self",
+     "key": "diet",
+     "certain": true,
+     "evidence": "get rid of the vegetarian thing"
+    }
+   ]
+  },
+  "fb103": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "self",
+     "key": "allergies",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "forget that im allergic to kiwi, turns out im not"
+    }
+   ]
+  },
+  "fb104": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "sam",
+     "key": "dislikes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "remove sam's dislikes"
+    }
+   ]
+  },
+  "fb105": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "self",
+     "key": "likes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "drop what u saved about my likes"
+    }
+   ]
+  },
+  "fb106": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "mom",
+     "key": "diet",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "erase my moms diet info"
+    }
+   ]
+  },
+  "fb107": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "self",
+     "key": "budget",
+     "evidence": "delete the budget you have for me"
+    }
+   ]
+  },
+  "fb108": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "son",
+     "key": "allergies",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "the peanut allergy note for my son, delete it"
+    }
+   ]
+  },
+  "fb109": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "self",
+     "key": "dislikes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "dont hate olives anymore, take that off"
+    }
+   ]
+  },
+  "fb110": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "self",
+     "key": "likes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "stop remembering what i like"
+    }
+   ]
+  },
+  "fb111": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "anna",
+     "key": "allergies",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "clear out anna's allergies"
+    }
+   ]
+  },
+  "fb112": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "self",
+     "key": "diet",
+     "certain": true,
+     "evidence": "remove my diet"
+    }
+   ]
+  },
+  "fb113": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "self",
+     "key": "budget",
+     "evidence": "nvm about the spending limit, forget it"
+    }
+   ]
+  },
+  "fb114": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "brother",
+     "key": "diet",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "my brother quit keto, forget his diet"
+    }
+   ]
+  },
+  "fb115": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "self",
+     "key": "dislikes",
+     "evidence": "delete my dislikes list"
+    }
+   ]
+  },
+  "fb116": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "dad",
+     "key": "likes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "forget everything about what dad likes"
+    }
+   ]
+  },
+  "fb117": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "self",
+     "key": "allergies",
+     "evidence": "unset my allergy info"
+    }
+   ]
+  },
+  "fb118": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "raj",
+     "key": "budget",
+     "evidence": "get rid of raj's budget"
+    }
+   ]
+  },
+  "fb119": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "self",
+     "key": "likes",
+     "evidence": "throw away my favorites list"
+    }
+   ]
+  },
+  "fb120": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "self",
+     "key": "diet",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "im no longer halal, remove it"
+    }
+   ]
+  },
+  "fb121": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "roommate",
+     "key": "dislikes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "roommate moved out, forget her dislikes"
+    }
+   ]
+  },
+  "fb122": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "self",
+     "key": "budget",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "forget what i said my lunch budget was"
+    }
+   ]
+  },
+  "fb123": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "self",
+     "key": "allergies",
+     "evidence": "remove my allergies, the doctor cleared me"
+    }
+   ]
+  },
+  "fb124": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "leo",
+     "key": "diet",
+     "certain": true,
+     "evidence": "lose the note about leo's diet"
+    }
+   ]
+  },
+  "fb125": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "forget",
+     "subject": "self",
+     "key": "dislikes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "erase my dislikes"
+    }
+   ]
+  },
+  "fb126": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "self",
+     "key": "budget",
+     "evidence": "how much did i say i wanna spend"
+    }
+   ]
+  },
+  "fb127": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "self",
+     "key": "diet",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "am i down as vegan or vegetarian?"
+    }
+   ]
+  },
+  "fb128": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "self",
+     "key": "allergies",
+     "evidence": "what am i allergic to"
+    }
+   ]
+  },
+  "fb129": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "self",
+     "key": "likes",
+     "certain": true,
+     "evidence": "what foods do i like according to you"
+    }
+   ]
+  },
+  "fb130": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "emma",
+     "key": "diet",
+     "evidence": "does emma have a diet thing?"
+    }
+   ]
+  },
+  "fb131": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "carlos",
+     "key": "likes",
+     "certain": true,
+     "evidence": "whats carlos into food wise"
+    }
+   ]
+  },
+  "fb132": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "daughter",
+     "key": "allergies",
+     "evidence": "any allergies on file for my daughter?"
+    }
+   ]
+  },
+  "fb133": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "self",
+     "key": "budget",
+     "evidence": "whats my food budget set to"
+    }
+   ]
+  },
+  "fb134": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "boss",
+     "key": "dislikes",
+     "evidence": "what does my boss not like eating"
+    }
+   ]
+  },
+  "fb135": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "self",
+     "key": "dislikes",
+     "evidence": "tell me my dislikes"
+    }
+   ]
+  },
+  "fb136": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "grandpa",
+     "key": "diet",
+     "evidence": "is grandpa on some kind of diet"
+    }
+   ]
+  },
+  "fb137": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "self",
+     "key": "budget",
+     "evidence": "what was the spending cap again"
+    }
+   ]
+  },
+  "fb138": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "omar",
+     "key": "allergies",
+     "evidence": "which foods set off omar's allergies"
+    }
+   ]
+  },
+  "fb139": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "self",
+     "key": "dislikes",
+     "certain": true,
+     "evidence": "do u know what i hate eating"
+    }
+   ]
+  },
+  "fb140": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "self",
+     "key": "diet",
+     "evidence": "whats my diet"
+    }
+   ]
+  },
+  "fb141": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "sofia",
+     "key": "likes",
+     "scope": "profile",
+     "certain": true,
+     "evidence": "what kind of food does sofia love"
+    }
+   ]
+  },
+  "fb142": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "dad",
+     "key": "budget"
+    }
+   ]
+  },
+  "fb143": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "self",
+     "key": "allergies",
+     "evidence": "what allergies did i give you"
+    }
+   ]
+  },
+  "fb144": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "nina",
+     "key": "dislikes",
+     "evidence": "whats nina's least favorite food"
+    }
+   ]
+  },
+  "fb145": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "self",
+     "key": "likes",
+     "scope": "task",
+     "certain": true,
+     "evidence": "remind me my favorite foods"
+    }
+   ]
+  },
+  "fb146": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "brother",
+     "key": "diet",
+     "evidence": "is my brother still eating keto?"
+    }
+   ]
+  },
+  "fb147": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "nephew",
+     "key": "allergies"
+    }
+   ]
+  },
+  "fb148": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "kenji",
+     "key": "budget",
+     "certain": true,
+     "evidence": "how much is kenji allowed to spend on dinner"
+    }
+   ]
+  },
+  "fb149": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "girlfriend",
+     "key": "dislikes",
+     "certain": true,
+     "evidence": "what stuff does my girlfriend dislike"
+    }
+   ]
+  },
+  "fb150": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "ask",
+     "subject": "self",
+     "key": "likes",
+     "certain": true,
+     "evidence": "what do you have saved as my favorites"
+    }
+   ]
+  },
+  "fb151": {
+   "ok": true,
+   "candidates": []
+  },
+  "fb152": {
+   "ok": true,
+   "candidates": []
+  },
+  "fb153": {
+   "ok": true,
+   "candidates": []
+  },
+  "fb154": {
+   "ok": true,
+   "candidates": []
+  },
+  "fb155": {
+   "ok": true,
+   "candidates": []
+  },
+  "fb156": {
+   "ok": true,
+   "candidates": []
+  },
+  "fb157": {
+   "ok": true,
+   "candidates": []
+  },
+  "fb158": {
+   "ok": true,
+   "candidates": []
+  },
+  "fb159": {
+   "ok": true,
+   "candidates": []
+  },
+  "fb160": {
+   "ok": true,
+   "candidates": []
+  },
+  "fb161": {
+   "ok": true,
+   "candidates": []
+  },
+  "fb162": {
+   "ok": true,
+   "candidates": []
+  },
+  "fb163": {
+   "ok": true,
+   "candidates": []
+  },
+  "fb164": {
+   "ok": true,
+   "candidates": []
+  },
+  "fb165": {
+   "ok": true,
+   "candidates": []
+  },
+  "fb166": {
+   "ok": true,
+   "candidates": []
+  },
+  "fb167": {
+   "ok": true,
+   "candidates": []
+  },
+  "fb168": {
+   "ok": true,
+   "candidates": []
+  },
+  "fb169": {
+   "ok": true,
+   "candidates": []
+  },
+  "fb170": {
+   "ok": true,
+   "candidates": []
+  },
+  "fb171": {
+   "ok": true,
+   "candidates": []
+  },
+  "fb172": {
+   "ok": true,
+   "candidates": []
+  },
+  "fb173": {
+   "ok": true,
+   "candidates": []
+  },
+  "fb174": {
+   "ok": true,
+   "candidates": []
+  },
+  "fb175": {
+   "ok": true,
+   "candidates": []
+  },
+  "fb176": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "share",
+     "key": "allergies",
+     "agents": "named",
+     "names": [
+      "@order-bot"
+     ]
+    }
+   ]
+  },
+  "fb177": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "share",
+     "key": "diet",
+     "agents": "named",
+     "names": [
+      "chef-ai"
+     ],
+     "evidence": "@chef-ai can use my diet info"
+    }
+   ]
+  },
+  "fb178": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "share",
+     "key": "budget",
+     "agents": "all",
+     "evidence": "give every assistant my budget"
+    }
+   ]
+  },
+  "fb179": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "share",
+     "key": "likes",
+     "agents": "named",
+     "names": [
+      "grocery agent"
+     ],
+     "evidence": "let the grocery agent have my likes"
+    },
+    {
+     "action": "share",
+     "key": "dislikes",
+     "agents": "named",
+     "names": [
+      "grocery agent"
+     ],
+     "evidence": "have my likes and dislikes"
+    }
+   ]
+  },
+  "fb180": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "share",
+     "key": "*",
+     "agents": "named",
+     "names": [
+      "@agent1qv7m2x9ldk4e"
+     ],
+     "evidence": "share my whole memory with @agent1qv7m2x9ldk4e"
+    }
+   ]
+  },
+  "fb181": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "share",
+     "key": "diet",
+     "agents": "named",
+     "names": [
+      "meal planner"
+     ],
+     "read_only": true
+    }
+   ]
+  },
+  "fb182": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "share",
+     "key": "allergies",
+     "agents": "all",
+     "read_only": true
+    }
+   ]
+  },
+  "fb183": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "share",
+     "key": "budget",
+     "agents": "named",
+     "names": [
+      "@dinner-helper"
+     ]
+    }
+   ]
+  },
+  "fb184": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "share",
+     "key": "diet",
+     "agents": "named",
+     "names": [
+      "@recipe-bot",
+      "the delivery agent"
+     ]
+    }
+   ]
+  },
+  "fb185": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "share",
+     "key": "*",
+     "agents": "all",
+     "evidence": "share everything with all my agents"
+    }
+   ]
+  },
+  "fb186": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "share",
+     "key": "budget",
+     "agents": "named",
+     "names": [
+      "@order-bot"
+     ],
+     "read_only": true
+    }
+   ]
+  },
+  "fb187": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "share",
+     "key": "allergies",
+     "agents": "named",
+     "names": [
+      "nutrition coach"
+     ]
+    },
+    {
+     "action": "share",
+     "key": "diet",
+     "agents": "named",
+     "names": [
+      "nutrition coach"
+     ]
+    }
+   ]
+  },
+  "fb188": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "share",
+     "key": "dislikes",
+     "agents": "all",
+     "read_only": false
+    }
+   ]
+  },
+  "fb189": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "share",
+     "key": "likes",
+     "agents": "named",
+     "names": [
+      "pantry-bot"
+     ]
+    }
+   ]
+  },
+  "fb190": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "share",
+     "key": "*",
+     "agents": "named",
+     "names": [
+      "@agent1qx0c8r5t2w"
+     ],
+     "read_only": true
+    }
+   ]
+  },
+  "fb191": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "share",
+     "key": "diet",
+     "agents": "named",
+     "names": [
+      "cooking assistant"
+     ]
+    }
+   ]
+  },
+  "fb192": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "share",
+     "key": "budget",
+     "agents": "named",
+     "names": [
+      "@takeout-bot"
+     ]
+    },
+    {
+     "action": "share",
+     "key": "dislikes",
+     "agents": "named",
+     "names": [
+      "@takeout-bot"
+     ]
+    }
+   ]
+  },
+  "fb193": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "share",
+     "key": "allergies",
+     "agents": "all",
+     "evidence": "every agent should know my allergies"
+    }
+   ]
+  },
+  "fb194": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "share",
+     "key": "likes",
+     "agents": "named",
+     "names": [
+      "recipe assistant"
+     ],
+     "read_only": true
+    }
+   ]
+  },
+  "fb195": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "share",
+     "key": "diet",
+     "agents": "named",
+     "names": [
+      "@sushi-concierge"
+     ]
+    }
+   ]
+  },
+  "fb196": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "share",
+     "key": "*",
+     "agents": "named",
+     "names": [
+      "@mealkit-agent"
+     ],
+     "evidence": "open up my memory to @mealkit-agent"
+    }
+   ]
+  },
+  "fb197": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "share",
+     "key": "budget",
+     "agents": "all",
+     "read_only": true
+    }
+   ]
+  },
+  "fb198": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "share",
+     "key": "dislikes",
+     "agents": "named",
+     "names": [
+      "@grocery-run"
+     ]
+    }
+   ]
+  },
+  "fb199": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "share",
+     "key": "likes",
+     "agents": "named",
+     "names": [
+      "meal planner"
+     ],
+     "evidence": "may edit my likes"
+    }
+   ]
+  },
+  "fb200": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "share",
+     "key": "allergies",
+     "agents": "named",
+     "names": [
+      "delivery agent"
+     ],
+     "read_only": true,
+     "evidence": "give the delivery agent read-only access to my allergies"
+    },
+    {
+     "action": "share",
+     "key": "diet",
+     "agents": "named",
+     "names": [
+      "delivery agent"
+     ],
+     "read_only": true,
+     "evidence": "read-only access to my ... diet"
+    },
+    {
+     "action": "share",
+     "key": "budget",
+     "agents": "named",
+     "names": [
+      "delivery agent"
+     ],
+     "read_only": true,
+     "evidence": "read-only access to my ... budget"
+    }
+   ]
+  },
+  "fb201": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "unshare",
+     "key": "budget",
+     "agents": "named",
+     "names": [
+      "@order-bot"
+     ]
+    }
+   ]
+  },
+  "fb202": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "unshare",
+     "key": "diet",
+     "agents": "named",
+     "names": [
+      "@chef-ai"
+     ]
+    }
+   ]
+  },
+  "fb203": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "unshare",
+     "key": "*",
+     "agents": "named",
+     "names": [
+      "@agent1qp4n8s6hy2"
+     ]
+    }
+   ]
+  },
+  "fb204": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "unshare",
+     "key": "allergies",
+     "agents": "named",
+     "names": [
+      "grocery agent"
+     ]
+    }
+   ]
+  },
+  "fb205": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "unshare",
+     "key": "dislikes",
+     "agents": "all"
+    }
+   ]
+  },
+  "fb206": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "unshare",
+     "key": "likes",
+     "agents": "named",
+     "names": [
+      "@pantry-bot"
+     ]
+    }
+   ]
+  },
+  "fb207": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "unshare",
+     "key": "*",
+     "agents": "named",
+     "names": [
+      "meal planner"
+     ]
+    }
+   ]
+  },
+  "fb208": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "unshare",
+     "key": "diet",
+     "agents": "named",
+     "names": [
+      "the nutrition coach"
+     ]
+    },
+    {
+     "action": "unshare",
+     "key": "allergies",
+     "agents": "named",
+     "names": [
+      "the nutrition coach"
+     ]
+    }
+   ]
+  },
+  "fb209": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "unshare",
+     "key": "budget",
+     "agents": "all"
+    }
+   ]
+  },
+  "fb210": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "unshare",
+     "key": "dislikes",
+     "agents": "named",
+     "names": [
+      "takeout-bot"
+     ],
+     "evidence": "lose access to my dislikes"
+    }
+   ]
+  },
+  "fb211": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "unshare",
+     "key": "*",
+     "agents": "all"
+    }
+   ]
+  },
+  "fb212": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "unshare",
+     "key": "allergies",
+     "agents": "named",
+     "names": [
+      "the delivery agent"
+     ]
+    }
+   ]
+  },
+  "fb213": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "unshare",
+     "key": "*",
+     "agents": "named",
+     "names": [
+      "@agent1qm2d7w9zr0"
+     ]
+    }
+   ]
+  },
+  "fb214": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "unshare",
+     "key": "budget",
+     "agents": "named",
+     "names": [
+      "recipe assistant"
+     ]
+    }
+   ]
+  },
+  "fb215": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "unshare",
+     "key": "likes",
+     "agents": "named",
+     "names": [
+      "@dinner-helper"
+     ]
+    }
+   ]
+  },
+  "fb216": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "unshare",
+     "key": "diet",
+     "agents": "all"
+    }
+   ]
+  },
+  "fb217": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "unshare",
+     "key": "diet",
+     "agents": "named",
+     "names": [
+      "@sushi-concierge"
+     ]
+    }
+   ]
+  },
+  "fb218": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "unshare",
+     "key": "budget",
+     "agents": "named",
+     "names": [
+      "cooking assistant"
+     ],
+     "evidence": "my cooking assistant shouldnt have my budget"
+    },
+    {
+     "action": "unshare",
+     "key": "likes",
+     "agents": "named",
+     "names": [
+      "cooking assistant"
+     ],
+     "evidence": "or likes now"
+    }
+   ]
+  },
+  "fb219": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "unshare",
+     "key": "*",
+     "agents": "named",
+     "names": [
+      "mealkit-agent"
+     ]
+    }
+   ]
+  },
+  "fb220": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "unshare",
+     "key": "allergies",
+     "agents": "all"
+    }
+   ]
+  },
+  "fb221": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "unshare",
+     "key": "dislikes",
+     "agents": "named",
+     "names": [
+      "@grocery-run"
+     ]
+    }
+   ]
+  },
+  "fb222": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "unshare",
+     "key": "likes",
+     "agents": "named",
+     "names": [
+      "@order-bot"
+     ]
+    }
+   ]
+  },
+  "fb223": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "unshare",
+     "key": "budget",
+     "agents": "all",
+     "evidence": "unshare it from all apps"
+    }
+   ]
+  },
+  "fb224": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "unshare",
+     "key": "diet",
+     "agents": "named",
+     "names": [
+      "pantry-bot"
+     ]
+    }
+   ]
+  },
+  "fb225": {
+   "ok": true,
+   "candidates": [
+    {
+     "action": "unshare",
+     "key": "dislikes",
+     "agents": "named",
+     "names": [
+      "delivery agent"
+     ]
+    }
+   ]
+  }
+ },
+ "per_class": {
+  "task_set": {
+   "right": 24,
+   "total": 25,
+   "pct": 96.0
+  },
+  "profile_set": {
+   "right": 25,
+   "total": 25,
+   "pct": 100.0
+  },
+  "unsure": {
+   "right": 24,
+   "total": 25,
+   "pct": 96.0
+  },
+  "other_person": {
+   "right": 25,
+   "total": 25,
+   "pct": 100.0
+  },
+  "forget": {
+   "right": 25,
+   "total": 25,
+   "pct": 100.0
+  },
+  "ask": {
+   "right": 25,
+   "total": 25,
+   "pct": 100.0
+  },
+  "none": {
+   "right": 25,
+   "total": 25,
+   "pct": 100.0
+  },
+  "share": {
+   "right": 25,
+   "total": 25,
+   "pct": 100.0
+  },
+  "unshare": {
+   "right": 25,
+   "total": 25,
+   "pct": 100.0
+  }
+ },
+ "overall": {
+  "right": 223,
+  "total": 225
+ }
+}
